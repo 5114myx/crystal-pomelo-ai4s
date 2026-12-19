@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1240" height="540" viewBox="0 0 1240 540" role="img" aria-label="Fig. 1 granulation timeline redrawn from reported observations">
+<style>
+  text { font-family: 'Microsoft YaHei','Noto Sans SC','PingFang SC','Hiragino Sans GB',sans-serif; fill: #102a2e; }
+  .title { font-size: 25px; font-weight: 800; letter-spacing: .2px; }
+  .subtitle { font-size: 14px; fill: #61757a; }
+  .axis-label { font-size: 14px; font-weight: 700; fill: #102a2e; }
+  .tick { font-size: 12px; fill: #61757a; }
+  .small { font-size: 12px; fill: #61757a; }
+  .note { font-size: 12.5px; fill: #61757a; }
+  .panel-title { font-size: 16px; font-weight: 800; }
+  .value { font-size: 13px; font-weight: 700; }
+</style>
+<rect width="1240" height="540" rx="24" fill="#fbfdfc"/>
+<rect x="0" y="0" width="1240" height="86" rx="24" fill="url(#hero)"/>
+<defs><linearGradient id="hero" x1="0" x2="1"><stop stop-color="#0f766e"/><stop offset="1" stop-color="#155e75"/></linearGradient></defs><text x="36" y="38" class="title" text-anchor="start" style="fill:white">图 1｜果实与汁胞粒化表型时间线</text><text x="36" y="64" class="subtitle" text-anchor="start" style="fill:#d7f4ef">依据 Yang 等（2025）公开摘要与原文图 1 描述重绘；不复制出版社照片</text><rect x="34" y="106" width="1172" height="150" rx="18" fill="#effaf6" stroke="#b9e3d6"/>
+<rect x="34" y="278" width="1172" height="150" rx="18" fill="#fff7ef" stroke="#f0d4bd"/><text x="58" y="138" class="panel-title" text-anchor="start" >T 处理</text><text x="58" y="162" class="small" text-anchor="start" >Guanxi 蜜柚花粉异花授粉</text><text x="58" y="310" class="panel-title" text-anchor="start" >CK 对照</text><text x="58" y="334" class="small" text-anchor="start" >水晶蜜柚自花授粉</text>
+      <circle cx="240" cy="182" r="56" fill="#dff5ec" stroke="#0f766e" stroke-width="4"/>
+      <path d="M 240 136 C 206 154, 206 210, 240 228 C 274 210, 274 154, 240 136 Z" fill="#f4d78d" opacity="0.95"/>
+      <path d="M 240 142 L 240 222" stroke="#fff8ec" stroke-width="4" opacity="0.75"/>
+      <circle cx="222" cy="176" r="5" fill="#f7f2d0" opacity="0.85"/>
+      <circle cx="258" cy="191" r="5" fill="#f7f2d0" opacity="0.85"/>
+      <circle cx="233" cy="205" r="4" fill="#f7f2d0" opacity="0.8"/>
+      
+      
+    
+      <circle cx="240" cy="354" r="56" fill="#fae8d8" stroke="#b85c2d" stroke-width="4"/>
+      <path d="M 240 308 C 206 326, 206 382, 240 400 C 274 382, 274 326, 240 308 Z" fill="#e9b974" opacity="0.95"/>
+      <path d="M 240 314 L 240 394" stroke="#fff8ec" stroke-width="4" opacity="0.75"/>
+      <circle cx="222" cy="348" r="5" fill="#f7f2d0" opacity="0.85"/>
+      <circle cx="258" cy="363" r="5" fill="#f7f2d0" opacity="0.85"/>
+      <circle cx="233" cy="377" r="4" fill="#f7f2d0" opacity="0.8"/>
+      
+      
+    <text x="240" y="254" class="axis-label" text-anchor="middle" >T 0 d</text><text x="240" y="426" class="axis-label" text-anchor="middle" >CK 0 d</text>
+      <circle cx="620" cy="182" r="56" fill="#dff5ec" stroke="#0f766e" stroke-width="4"/>
+      <path d="M 620 136 C 586 154, 586 210, 620 228 C 654 210, 654 154, 620 136 Z" fill="#f4d78d" opacity="0.95"/>
+      <path d="M 620 142 L 620 222" stroke="#fff8ec" stroke-width="4" opacity="0.75"/>
+      <circle cx="602" cy="176" r="5" fill="#f7f2d0" opacity="0.85"/>
+      <circle cx="638" cy="191" r="5" fill="#f7f2d0" opacity="0.85"/>
+      <circle cx="613" cy="205" r="4" fill="#f7f2d0" opacity="0.8"/>
+      
+      
+    
+      <circle cx="620" cy="354" r="56" fill="#fae8d8" stroke="#b85c2d" stroke-width="4"/>
+      <path d="M 620 308 C 586 326, 586 382, 620 400 C 654 382, 654 326, 620 308 Z" fill="#e9b974" opacity="0.95"/>
+      <path d="M 620 314 L 620 394" stroke="#fff8ec" stroke-width="4" opacity="0.75"/>
+      <circle cx="602" cy="348" r="5" fill="#f7f2d0" opacity="0.85"/>
+      <circle cx="638" cy="363" r="5" fill="#f7f2d0" opacity="0.85"/>
+      <circle cx="613" cy="377" r="4" fill="#f7f2d0" opacity="0.8"/>
+      
+      
+    <text x="620" y="254" class="axis-label" text-anchor="middle" >T 50 d</text><text x="620" y="426" class="axis-label" text-anchor="middle" >CK 50 d</text>
+      <circle cx="1000" cy="182" r="56" fill="#dff5ec" stroke="#0f766e" stroke-width="4"/>
+      <path d="M 1000 136 C 966 154, 966 210, 1000 228 C 1034 210, 1034 154, 1000 136 Z" fill="#f4d78d" opacity="0.95"/>
+      <path d="M 1000 142 L 1000 222" stroke="#fff8ec" stroke-width="4" opacity="0.75"/>
+      <circle cx="982" cy="176" r="5" fill="#f7f2d0" opacity="0.85"/>
+      <circle cx="1018" cy="191" r="5" fill="#f7f2d0" opacity="0.85"/>
+      <circle cx="993" cy="205" r="4" fill="#f7f2d0" opacity="0.8"/>
+      <path d="M 1039 142 q 19 12 9 37" fill="none" stroke="#10b981" stroke-width="5" stroke-linecap="round"/><path d="M 1043 172 l 8 10 l 9 -13" fill="none" stroke="#10b981" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      
+    
+      <circle cx="1000" cy="354" r="56" fill="#fae8d8" stroke="#b85c2d" stroke-width="4"/>
+      <path d="M 1000 308 C 966 326, 966 382, 1000 400 C 1034 382, 1034 326, 1000 308 Z" fill="#b9875f" opacity="0.95"/>
+      <path d="M 1000 314 L 1000 394" stroke="#fff8ec" stroke-width="4" opacity="0.75"/>
+      <circle cx="982" cy="348" r="5" fill="#7f5137" opacity="0.85"/>
+      <circle cx="1018" cy="363" r="5" fill="#7f5137" opacity="0.85"/>
+      <circle cx="993" cy="377" r="4" fill="#7f5137" opacity="0.8"/>
+      
+      <path d="M 990 336 l 20 20 m 0 -20 l -20 20" stroke="#b42318" stroke-width="5" stroke-linecap="round"/>
+    <text x="1000" y="254" class="axis-label" text-anchor="middle" >T 80 d</text><text x="1000" y="426" class="axis-label" text-anchor="middle" >CK 80 d</text><path d="M 96 452 H 670" stroke="#dce7e7" stroke-width="4" stroke-linecap="round"/>
+<circle cx="96" cy="452" r="8" fill="#0f766e"/><circle cx="383" cy="452" r="8" fill="#d89000"/><circle cx="670" cy="452" r="8" fill="#b42318"/>
+<text x="96" y="482" class="small" text-anchor="middle" >0 d：成熟采后</text><text x="383" y="482" class="small" text-anchor="middle" >50 d：处理间差异积累</text><text x="670" y="482" class="value" text-anchor="middle" >80 d：CK 明显粒化；T 粒化延迟</text><text x="36" y="520" class="note" text-anchor="start" >原文结论：异花授粉在 80 d 时仍延缓汁胞粒化；本图为机制阅读用示意，不用于定量表型评分。</text>
+</svg>

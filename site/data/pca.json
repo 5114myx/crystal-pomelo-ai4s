@@ -1,0 +1,188 @@
+{
+  "provenance": "Approximate raster digitization of Yang et al. (2025), Fig. 2; retained for pattern reproduction only.",
+  "method": "Point centres were read against the plotted PC1/PC2 axes with a nominal reading uncertainty of roughly ±0.8 score units. Values are not raw PCA inputs.",
+  "sourceImage": "https://ars.els-cdn.com/content/image/1-s2.0-S0925521425004430-gr2_lrg.jpg",
+  "explainedVariance": {
+    "pc1Pct": 24.23,
+    "pc2Pct": 22
+  },
+  "groups": [
+    {
+      "id": "CK0d",
+      "label": "CK 0 d",
+      "color": "#F8766D",
+      "treatment": "CK",
+      "time_day": 0
+    },
+    {
+      "id": "T0d",
+      "label": "T 0 d",
+      "color": "#D89000",
+      "treatment": "T",
+      "time_day": 0
+    },
+    {
+      "id": "CK50d",
+      "label": "CK 50 d",
+      "color": "#A3A500",
+      "treatment": "CK",
+      "time_day": 50
+    },
+    {
+      "id": "T50d",
+      "label": "T 50 d",
+      "color": "#39B600",
+      "treatment": "T",
+      "time_day": 50
+    },
+    {
+      "id": "CK80d",
+      "label": "CK 80 d",
+      "color": "#00BFC4",
+      "treatment": "CK",
+      "time_day": 80
+    },
+    {
+      "id": "T80d",
+      "label": "T 80 d",
+      "color": "#00B0F6",
+      "treatment": "T",
+      "time_day": 80
+    },
+    {
+      "id": "QC",
+      "label": "QC",
+      "color": "#E76BF3",
+      "treatment": "QC",
+      "time_day": null
+    }
+  ],
+  "points": [
+    {
+      "sample": 1,
+      "group": "CK0d",
+      "pc1": 0.4,
+      "pc2": 9.6
+    },
+    {
+      "sample": 2,
+      "group": "CK0d",
+      "pc1": -0.7,
+      "pc2": 26.4
+    },
+    {
+      "sample": 3,
+      "group": "CK0d",
+      "pc1": -6.4,
+      "pc2": 19.2
+    },
+    {
+      "sample": 4,
+      "group": "T0d",
+      "pc1": -4.5,
+      "pc2": 11
+    },
+    {
+      "sample": 5,
+      "group": "T0d",
+      "pc1": -15.3,
+      "pc2": -49.5
+    },
+    {
+      "sample": 6,
+      "group": "T0d",
+      "pc1": 5.6,
+      "pc2": 17.8
+    },
+    {
+      "sample": 7,
+      "group": "CK50d",
+      "pc1": 10.9,
+      "pc2": 9.7
+    },
+    {
+      "sample": 8,
+      "group": "CK50d",
+      "pc1": -8.1,
+      "pc2": 5.5
+    },
+    {
+      "sample": 9,
+      "group": "CK50d",
+      "pc1": -3.6,
+      "pc2": 13.4
+    },
+    {
+      "sample": 10,
+      "group": "T50d",
+      "pc1": -13.2,
+      "pc2": 0.1
+    },
+    {
+      "sample": 11,
+      "group": "T50d",
+      "pc1": -4.9,
+      "pc2": 1.9
+    },
+    {
+      "sample": 12,
+      "group": "T50d",
+      "pc1": -13.2,
+      "pc2": -5.2
+    },
+    {
+      "sample": 13,
+      "group": "CK80d",
+      "pc1": 33.2,
+      "pc2": -9.3
+    },
+    {
+      "sample": 14,
+      "group": "CK80d",
+      "pc1": 16.2,
+      "pc2": 1.3
+    },
+    {
+      "sample": 15,
+      "group": "CK80d",
+      "pc1": 12,
+      "pc2": 5.7
+    },
+    {
+      "sample": 16,
+      "group": "T80d",
+      "pc1": -9.5,
+      "pc2": -6.3
+    },
+    {
+      "sample": 17,
+      "group": "T80d",
+      "pc1": -14.4,
+      "pc2": 6.8
+    },
+    {
+      "sample": 18,
+      "group": "T80d",
+      "pc1": -10.8,
+      "pc2": 6.5
+    },
+    {
+      "sample": 19,
+      "group": "QC",
+      "pc1": 1.8,
+      "pc2": -1.2
+    },
+    {
+      "sample": 20,
+      "group": "QC",
+      "pc1": 1.3,
+      "pc2": -2.4
+    },
+    {
+      "sample": 21,
+      "group": "QC",
+      "pc1": 2.6,
+      "pc2": -3
+    }
+  ]
+}

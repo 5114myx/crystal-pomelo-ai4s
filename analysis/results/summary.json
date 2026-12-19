@@ -1,0 +1,709 @@
+{
+  "schemaVersion": "1.0",
+  "generatedAt": "2026-12-19T12:35:35.714Z",
+  "skill": {
+    "name": "crystal-pomelo-metabolomics",
+    "path": "skills/crystal-pomelo-metabolomics/SKILL.md",
+    "invocation": "Used $crystal-pomelo-metabolomics to extract, validate, quantify, plot, and interpret the Yang et al. (2025) supplementary peak-area table."
+  },
+  "citation": {
+    "title": "Metabolome and transcriptome analyses reveal that pollination with 'Guanxi' honey pomelo pollen alleviates the postharvest fruit granulation of 'crystal' honey pomelo",
+    "authors": [
+      "Jing Yang",
+      "Minxian Duan",
+      "Birong Zhang",
+      "Wenbin Shi",
+      "Suyun Yan",
+      "Xuejia Li",
+      "Chunrui Long",
+      "Hongming Liu",
+      "Lina Guo",
+      "Hanyao Zhang",
+      "Xianyan Zhou"
+    ],
+    "journal": "Postharvest Biology and Technology",
+    "year": 2025,
+    "volume": 230,
+    "article": "113831",
+    "doi": "10.1016/j.postharvbio.2025.113831",
+    "doiUrl": "https://doi.org/10.1016/j.postharvbio.2025.113831",
+    "publisherUrl": "https://www.sciencedirect.com/science/article/abs/pii/S0925521425004430"
+  },
+  "retrievalDate": "2026-12-19",
+  "source": {
+    "inputFile": "data/differential_metabolites.csv",
+    "inputSha256": "e142e578198fd7acf8e0a078d4a7b99db812b9bc91242fdf617d6e79f6b9df35",
+    "supplementaryUrl": "https://ars.els-cdn.com/content/image/1-s2.0-S0925521425004430-mmc1.docx",
+    "dataLevel": "group-level mean LC-MS peak area"
+  },
+  "totals": {
+    "metabolites": 235,
+    "up": 121,
+    "down": 114,
+    "times": [
+      0,
+      50,
+      80
+    ],
+    "countsByTime": {
+      "0": 17,
+      "50": 42,
+      "80": 176
+    },
+    "keyMarkers": 10
+  },
+  "methods": {
+    "effectFormula": [
+      "log2(treatment/control)"
+    ],
+    "thresholds": {
+      "reportedPValue": "p < 0.05",
+      "reportedVip": "VIP >= 1",
+      "direction": "treatment mean compared with control mean"
+    },
+    "moduleAnnotation": "Transparent keyword rules in scripts/lib.mjs; exploratory only.",
+    "kruskalWallis": "Tie-corrected H statistic across storage-time log2FC distributions.",
+    "pairwise": "Two-sided Mann-Whitney normal approximation with continuity and tie correction; Holm adjustment across 3 pairs."
+  },
+  "timeSummary": [
+    {
+      "time_day": 0,
+      "contrast": "T0d_vs_CK0d",
+      "control_group": "CK0d",
+      "treatment_group": "T0d",
+      "n": 17,
+      "up": 15,
+      "down": 2,
+      "mean_log2fc": 1.288353,
+      "median_log2fc": 1.324414,
+      "q1_log2fc": 1.10815,
+      "q3_log2fc": 1.593551,
+      "median_fold_change": 2.504312,
+      "min_log2fc": -1.623292,
+      "max_log2fc": 3.642844,
+      "max_abs_log2fc": 3.642844
+    },
+    {
+      "time_day": 50,
+      "contrast": "T50d_vs_CK50d",
+      "control_group": "CK50d",
+      "treatment_group": "T50d",
+      "n": 42,
+      "up": 36,
+      "down": 6,
+      "mean_log2fc": 0.909603,
+      "median_log2fc": 1.124172,
+      "q1_log2fc": 0.588517,
+      "q3_log2fc": 1.639316,
+      "median_fold_change": 2.179764,
+      "min_log2fc": -1.936475,
+      "max_log2fc": 2.273628,
+      "max_abs_log2fc": 2.273628
+    },
+    {
+      "time_day": 80,
+      "contrast": "T80d_vs_CK80d",
+      "control_group": "CK80d",
+      "treatment_group": "T80d",
+      "n": 176,
+      "up": 70,
+      "down": 106,
+      "mean_log2fc": -0.862572,
+      "median_log2fc": -1.183409,
+      "q1_log2fc": -2.42391,
+      "q3_log2fc": 1.137889,
+      "median_fold_change": 0.44031,
+      "min_log2fc": -5.122116,
+      "max_log2fc": 2.473564,
+      "max_abs_log2fc": 5.122116
+    }
+  ],
+  "statistics": {
+    "kruskalWallis": {
+      "h": 38.006341,
+      "raw_h": 38.006341,
+      "tie_correction": 1,
+      "df": 2,
+      "p_value": 5.585e-9,
+      "epsilon_squared": 0.1552,
+      "interpretation": "Storage-time distributions of differential-metabolite log2FC differ if p < 0.05."
+    },
+    "pairwiseMannWhitney": [
+      {
+        "first_time_day": 0,
+        "second_time_day": 50,
+        "contrast": "day_0_vs_day_50",
+        "n_first": 17,
+        "n_second": 42,
+        "u": 294,
+        "z": 1.046,
+        "p_value": 0.29554523,
+        "rank_biserial": 0.1765,
+        "common_language_effect": 0.5882,
+        "interpretation": "positive rank-biserial means day 0 log2FC tends to exceed day 50",
+        "p_adjusted_holm": 0.29554523
+      },
+      {
+        "first_time_day": 0,
+        "second_time_day": 80,
+        "contrast": "day_0_vs_day_80",
+        "n_first": 17,
+        "n_second": 176,
+        "u": 605,
+        "z": 4.049,
+        "p_value": 0.00005145,
+        "rank_biserial": 0.5956,
+        "common_language_effect": 0.7978,
+        "interpretation": "positive rank-biserial means day 0 log2FC tends to exceed day 80",
+        "p_adjusted_holm": 0.0001029
+      },
+      {
+        "first_time_day": 50,
+        "second_time_day": 80,
+        "contrast": "day_50_vs_day_80",
+        "n_first": 42,
+        "n_second": 176,
+        "u": 1817,
+        "z": 5.1144,
+        "p_value": 3.1e-7,
+        "rank_biserial": 0.5084,
+        "common_language_effect": 0.7542,
+        "interpretation": "positive rank-biserial means day 50 log2FC tends to exceed day 80",
+        "p_adjusted_holm": 9.3e-7
+      }
+    ]
+  },
+  "moduleSummary": [
+    {
+      "time_day": 0,
+      "module": "amino_acid_peptide",
+      "module_label": "氨基酸/肽相关",
+      "n": 4,
+      "up": 2,
+      "down": 2,
+      "median_log2fc": 0.420082,
+      "q1_log2fc": -0.930659,
+      "q3_log2fc": 1.5942,
+      "mean_log2fc": 0.243459
+    },
+    {
+      "time_day": 0,
+      "module": "organic_acid",
+      "module_label": "有机酸相关",
+      "n": 3,
+      "up": 3,
+      "down": 0,
+      "median_log2fc": 1.376736,
+      "q1_log2fc": 1.335437,
+      "q3_log2fc": 1.475064,
+      "mean_log2fc": 1.414755
+    },
+    {
+      "time_day": 0,
+      "module": "phenylpropanoid_lignin",
+      "module_label": "苯丙烷/木质素相关",
+      "n": 2,
+      "up": 2,
+      "down": 0,
+      "median_log2fc": 1.230665,
+      "q1_log2fc": 1.183791,
+      "q3_log2fc": 1.27754,
+      "mean_log2fc": 1.230665
+    },
+    {
+      "time_day": 0,
+      "module": "flavonoid",
+      "module_label": "类黄酮相关",
+      "n": 5,
+      "up": 5,
+      "down": 0,
+      "median_log2fc": 2.310224,
+      "q1_log2fc": 1.593551,
+      "q3_log2fc": 3.075759,
+      "mean_log2fc": 2.346106
+    },
+    {
+      "time_day": 0,
+      "module": "other",
+      "module_label": "其他",
+      "n": 1,
+      "up": 1,
+      "down": 0,
+      "median_log2fc": 1.174647,
+      "q1_log2fc": 1.174647,
+      "q3_log2fc": 1.174647,
+      "mean_log2fc": 1.174647
+    },
+    {
+      "time_day": 0,
+      "module": "sugar_carbohydrate",
+      "module_label": "糖与碳水化合物",
+      "n": 2,
+      "up": 2,
+      "down": 0,
+      "median_log2fc": 0.658693,
+      "q1_log2fc": 0.634518,
+      "q3_log2fc": 0.682869,
+      "mean_log2fc": 0.658693
+    },
+    {
+      "time_day": 50,
+      "module": "amino_acid_peptide",
+      "module_label": "氨基酸/肽相关",
+      "n": 2,
+      "up": 0,
+      "down": 2,
+      "median_log2fc": -1.539328,
+      "q1_log2fc": -1.737902,
+      "q3_log2fc": -1.340755,
+      "mean_log2fc": -1.539328
+    },
+    {
+      "time_day": 50,
+      "module": "organic_acid",
+      "module_label": "有机酸相关",
+      "n": 1,
+      "up": 1,
+      "down": 0,
+      "median_log2fc": 0.392469,
+      "q1_log2fc": 0.392469,
+      "q3_log2fc": 0.392469,
+      "mean_log2fc": 0.392469
+    },
+    {
+      "time_day": 50,
+      "module": "phenylpropanoid_lignin",
+      "module_label": "苯丙烷/木质素相关",
+      "n": 2,
+      "up": 2,
+      "down": 0,
+      "median_log2fc": 0.520262,
+      "q1_log2fc": 0.494828,
+      "q3_log2fc": 0.545696,
+      "mean_log2fc": 0.520262
+    },
+    {
+      "time_day": 50,
+      "module": "flavonoid",
+      "module_label": "类黄酮相关",
+      "n": 16,
+      "up": 16,
+      "down": 0,
+      "median_log2fc": 1.581629,
+      "q1_log2fc": 1.26557,
+      "q3_log2fc": 1.731542,
+      "mean_log2fc": 1.519098
+    },
+    {
+      "time_day": 50,
+      "module": "other",
+      "module_label": "其他",
+      "n": 8,
+      "up": 6,
+      "down": 2,
+      "median_log2fc": 0.716385,
+      "q1_log2fc": -0.038777,
+      "q3_log2fc": 1.455307,
+      "mean_log2fc": 0.549013
+    },
+    {
+      "time_day": 50,
+      "module": "sugar_carbohydrate",
+      "module_label": "糖与碳水化合物",
+      "n": 4,
+      "up": 2,
+      "down": 2,
+      "median_log2fc": 0.117432,
+      "q1_log2fc": -0.507404,
+      "q3_log2fc": 0.662979,
+      "mean_log2fc": 0.038143
+    },
+    {
+      "time_day": 50,
+      "module": "lipid_lipidlike",
+      "module_label": "脂质/类脂",
+      "n": 9,
+      "up": 9,
+      "down": 0,
+      "median_log2fc": 1.100957,
+      "q1_log2fc": 1.03607,
+      "q3_log2fc": 1.65927,
+      "mean_log2fc": 1.222084
+    },
+    {
+      "time_day": 80,
+      "module": "amino_acid_peptide",
+      "module_label": "氨基酸/肽相关",
+      "n": 46,
+      "up": 17,
+      "down": 29,
+      "median_log2fc": -1.412481,
+      "q1_log2fc": -2.16468,
+      "q3_log2fc": 0.938266,
+      "mean_log2fc": -0.895456
+    },
+    {
+      "time_day": 80,
+      "module": "organic_acid",
+      "module_label": "有机酸相关",
+      "n": 13,
+      "up": 5,
+      "down": 8,
+      "median_log2fc": -1.498347,
+      "q1_log2fc": -2.748938,
+      "q3_log2fc": 1.09514,
+      "mean_log2fc": -1.044563
+    },
+    {
+      "time_day": 80,
+      "module": "phenylpropanoid_lignin",
+      "module_label": "苯丙烷/木质素相关",
+      "n": 23,
+      "up": 5,
+      "down": 18,
+      "median_log2fc": -1.892886,
+      "q1_log2fc": -3.322069,
+      "q3_log2fc": -0.711938,
+      "mean_log2fc": -1.744535
+    },
+    {
+      "time_day": 80,
+      "module": "flavonoid",
+      "module_label": "类黄酮相关",
+      "n": 9,
+      "up": 6,
+      "down": 3,
+      "median_log2fc": 1.715794,
+      "q1_log2fc": -1.609314,
+      "q3_log2fc": 2.27306,
+      "mean_log2fc": 0.481383
+    },
+    {
+      "time_day": 80,
+      "module": "other",
+      "module_label": "其他",
+      "n": 63,
+      "up": 24,
+      "down": 39,
+      "median_log2fc": -1.152602,
+      "q1_log2fc": -2.800585,
+      "q3_log2fc": 1.014666,
+      "mean_log2fc": -1.003022
+    },
+    {
+      "time_day": 80,
+      "module": "sugar_carbohydrate",
+      "module_label": "糖与碳水化合物",
+      "n": 14,
+      "up": 9,
+      "down": 5,
+      "median_log2fc": 0.746797,
+      "q1_log2fc": -0.97145,
+      "q3_log2fc": 1.339807,
+      "mean_log2fc": 0.19182
+    },
+    {
+      "time_day": 80,
+      "module": "lipid_lipidlike",
+      "module_label": "脂质/类脂",
+      "n": 1,
+      "up": 0,
+      "down": 1,
+      "median_log2fc": -2.178554,
+      "q1_log2fc": -2.178554,
+      "q3_log2fc": -2.178554,
+      "mean_log2fc": -2.178554
+    },
+    {
+      "time_day": 80,
+      "module": "nucleotide_nitrogen",
+      "module_label": "核苷酸/含氮代谢物",
+      "n": 7,
+      "up": 4,
+      "down": 3,
+      "median_log2fc": 1.398523,
+      "q1_log2fc": -1.275803,
+      "q3_log2fc": 1.507688,
+      "mean_log2fc": 0.204717
+    }
+  ],
+  "markerSummary": [
+    {
+      "time_day": 0,
+      "metabolite": "Lonicerin",
+      "role": "摘要点名的上调黄酮",
+      "module": "flavonoid",
+      "module_label": "类黄酮相关",
+      "control_mean_peak_area": 217667,
+      "treatment_mean_peak_area": 656900,
+      "fold_change": 3.017913,
+      "log2fc": 1.593551,
+      "p_value": 0.0228,
+      "vip": 1.36,
+      "direction": "Up"
+    },
+    {
+      "time_day": 0,
+      "metabolite": "D-Glucose 1-phosphate",
+      "role": "糖磷酸中间体",
+      "module": "sugar_carbohydrate",
+      "module_label": "糖与碳水化合物",
+      "control_mean_peak_area": 877100,
+      "treatment_mean_peak_area": 1339000,
+      "fold_change": 1.526622,
+      "log2fc": 0.610343,
+      "p_value": 0.0433,
+      "vip": 1.35,
+      "direction": "Up"
+    },
+    {
+      "time_day": 80,
+      "metabolite": "L-Phenylalanine",
+      "role": "苯丙烷途径起始氨基酸",
+      "module": "phenylpropanoid_lignin",
+      "module_label": "苯丙烷/木质素相关",
+      "control_mean_peak_area": 19050000,
+      "treatment_mean_peak_area": 54163333,
+      "fold_change": 2.84322,
+      "log2fc": 1.507526,
+      "p_value": 0.0003,
+      "vip": 1.43,
+      "direction": "Up"
+    },
+    {
+      "time_day": 80,
+      "metabolite": "3-O-p-Coumaroylquinic acid",
+      "role": "酚酸/木质素相关分支",
+      "module": "phenylpropanoid_lignin",
+      "module_label": "苯丙烷/木质素相关",
+      "control_mean_peak_area": 132793,
+      "treatment_mean_peak_area": 6777,
+      "fold_change": 0.051034,
+      "log2fc": -4.292389,
+      "p_value": 0.0011,
+      "vip": 1.6,
+      "direction": "Down"
+    },
+    {
+      "time_day": 80,
+      "metabolite": "Cinnamic Acid",
+      "role": "肉桂酸中间体",
+      "module": "phenylpropanoid_lignin",
+      "module_label": "苯丙烷/木质素相关",
+      "control_mean_peak_area": 1058967,
+      "treatment_mean_peak_area": 2882667,
+      "fold_change": 2.72215,
+      "log2fc": 1.444747,
+      "p_value": 0.0057,
+      "vip": 1.44,
+      "direction": "Up"
+    },
+    {
+      "time_day": 80,
+      "metabolite": "Kaempferol 3-O-robinobioside",
+      "role": "摘要点名的上调黄酮醇",
+      "module": "flavonoid",
+      "module_label": "类黄酮相关",
+      "control_mean_peak_area": 39123,
+      "treatment_mean_peak_area": 189100,
+      "fold_change": 4.833474,
+      "log2fc": 2.27306,
+      "p_value": 0.0069,
+      "vip": 1.9,
+      "direction": "Up"
+    },
+    {
+      "time_day": 80,
+      "metabolite": "Lonicerin",
+      "role": "摘要点名的上调黄酮",
+      "module": "flavonoid",
+      "module_label": "类黄酮相关",
+      "control_mean_peak_area": 81213,
+      "treatment_mean_peak_area": 397233,
+      "fold_change": 4.891249,
+      "log2fc": 2.290203,
+      "p_value": 0.0092,
+      "vip": 1.83,
+      "direction": "Up"
+    },
+    {
+      "time_day": 80,
+      "metabolite": "Sinapic acid-O-glucoside",
+      "role": "芥子酸酚类分支",
+      "module": "phenylpropanoid_lignin",
+      "module_label": "苯丙烷/木质素相关",
+      "control_mean_peak_area": 3097333,
+      "treatment_mean_peak_area": 256067,
+      "fold_change": 0.082673,
+      "log2fc": -3.596433,
+      "p_value": 0.011,
+      "vip": 1.52,
+      "direction": "Down"
+    },
+    {
+      "time_day": 80,
+      "metabolite": "Ferulic Acid",
+      "role": "木质素单体前体相关",
+      "module": "phenylpropanoid_lignin",
+      "module_label": "苯丙烷/木质素相关",
+      "control_mean_peak_area": 824467,
+      "treatment_mean_peak_area": 37306,
+      "fold_change": 0.045249,
+      "log2fc": -4.465982,
+      "p_value": 0.0195,
+      "vip": 1.73,
+      "direction": "Down"
+    },
+    {
+      "time_day": 80,
+      "metabolite": "Fructose",
+      "role": "可溶性糖/品质相关",
+      "module": "sugar_carbohydrate",
+      "module_label": "糖与碳水化合物",
+      "control_mean_peak_area": 4182000,
+      "treatment_mean_peak_area": 13993333,
+      "fold_change": 3.346086,
+      "log2fc": 1.742475,
+      "p_value": 0.0304,
+      "vip": 1.6,
+      "direction": "Up"
+    },
+    {
+      "time_day": 80,
+      "metabolite": "D-Glucose 1-phosphate",
+      "role": "糖磷酸中间体",
+      "module": "sugar_carbohydrate",
+      "module_label": "糖与碳水化合物",
+      "control_mean_peak_area": 1595333,
+      "treatment_mean_peak_area": 962367,
+      "fold_change": 0.603239,
+      "log2fc": -0.729199,
+      "p_value": 0.0367,
+      "vip": 1.64,
+      "direction": "Down"
+    },
+    {
+      "time_day": 80,
+      "metabolite": "D-Glucose",
+      "role": "可溶性糖/品质相关",
+      "module": "sugar_carbohydrate",
+      "module_label": "糖与碳水化合物",
+      "control_mean_peak_area": 2556000,
+      "treatment_mean_peak_area": 6763667,
+      "fold_change": 2.646192,
+      "log2fc": 1.403918,
+      "p_value": 0.0392,
+      "vip": 1.75,
+      "direction": "Up"
+    }
+  ],
+  "reportedPaper": {
+    "obviousGranulationControlByDay": 80,
+    "granulationDelayedInTreatment": true,
+    "differentialMetaboliteClasses": 42,
+    "differentialIndividualMetabolites": 235,
+    "mostPrimaryUpregulatedInTreatment": true,
+    "majoritySecondaryDownregulatedInTreatment": true,
+    "highlightedUpFlavonoids": [
+      "Kaempferol 3-O-robinobioside",
+      "Lonicerin"
+    ],
+    "ligninRelatedDEGs": 54,
+    "downregulatedLigninRelatedDEGs": 49,
+    "downregulatedLigninRelatedDEGPercent": 90.7,
+    "highlightedDownGeneFamilies": [
+      "PAL",
+      "C4H",
+      "CCR",
+      "F5H",
+      "POD"
+    ],
+    "coreConclusion": "Cross-pollination inhibits lignin accumulation in juice sacs and thereby alleviates postharvest granulation."
+  },
+  "publishedFigure3Intercepts": [
+    {
+      "contrast": "T0d vs CK0d",
+      "r2Intercept": 0.94,
+      "q2Intercept": -1.78,
+      "observedR2": 1
+    },
+    {
+      "contrast": "T50d vs CK50d",
+      "r2Intercept": 0.98,
+      "q2Intercept": -1.21,
+      "observedR2": 1
+    },
+    {
+      "contrast": "T80d vs CK80d",
+      "r2Intercept": 0.94,
+      "q2Intercept": -1.72,
+      "observedR2": 1
+    }
+  ],
+  "publishedFigure4FeatureCounts": [
+    {
+      "time_day": 0,
+      "contrast": "T0d vs CK0d",
+      "up": 497,
+      "down": 823,
+      "not_significant": 18347,
+      "total": 19667
+    },
+    {
+      "time_day": 50,
+      "contrast": "T50d vs CK50d",
+      "up": 1200,
+      "down": 1389,
+      "not_significant": 17283,
+      "total": 19872
+    },
+    {
+      "time_day": 80,
+      "contrast": "T80d vs CK80d",
+      "up": 2251,
+      "down": 2965,
+      "not_significant": 14576,
+      "total": 19792
+    }
+  ],
+  "figureReproduction": [
+    {
+      "figure": "Fig. 1",
+      "status": "redrawn_schematic",
+      "title": "果实与汁胞粒化表型时间线"
+    },
+    {
+      "figure": "Fig. 2",
+      "status": "digitized_approximation",
+      "title": "PCA 得分平面近似数字化"
+    },
+    {
+      "figure": "Fig. 3",
+      "status": "reported_intercepts",
+      "title": "OPLS-DA 置换检验截距摘要"
+    },
+    {
+      "figure": "Fig. 4",
+      "status": "reanalyzed_supplement",
+      "title": "235 个补充差异代谢物火山图复算"
+    },
+    {
+      "figure": "Fig. 5",
+      "status": "module_evidence_only",
+      "title": "代谢模块证据图（无未公开 GeneRatio 表）"
+    },
+    {
+      "figure": "Fig. 6",
+      "status": "mechanism_summary",
+      "title": "苯丙烷/木质素机制图重绘"
+    }
+  ],
+  "limitations": [
+    "The supplement provides group means, p-values, VIP values, and directions, not individual replicates; t-tests and OPLS-DA cannot be recomputed from raw replicates.",
+    "The full untargeted feature matrix is unavailable, so the published Fig. 4 all-feature volcano cannot be recreated point-for-point.",
+    "Fruit-quality phenotypes (SSC, TA, firmness, juice yield, granulation score) and replicate-level transcriptome tables are not included; quality interpretation remains metabolite-level.",
+    "The PCA score plot is an approximate raster digitization retained for visual pattern reproduction, not a substitute for raw PCA scores.",
+    "Module classification uses name-based keyword rules and is exploratory, not an authoritative chemical ontology or KEGG enrichment analysis.",
+    "LC-MS peak areas are relative responses and should not be reported as absolute concentrations."
+  ]
+}

@@ -1,0 +1,427 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="水晶蜜柚异花授粉、采后粒化、LC-MS 代谢组与果实品质的 AI4S 可追溯复现工作台。">
+  <meta name="theme-color" content="#0f5f5a">
+  <title>水晶蜜柚 AI4S｜代谢组、峰面积与果实品质复现</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="config.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳至正文</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#top" aria-label="返回顶部">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 48 48"><circle cx="24" cy="25" r="17" fill="#f4d88f" stroke="#d8f3ec" stroke-width="3"/><path d="M24 9C15 17 15 33 24 41C33 33 33 17 24 9Z" fill="#fff4cf"/><path d="M24 11V39" stroke="#0f766e" stroke-width="2.5" stroke-linecap="round" opacity=".65"/></svg>
+        </span>
+        <span class="brand-copy"><strong>柚见组学</strong><small>AI4S · Crystal Pomelo</small></span>
+      </a>
+      <nav class="top-nav" aria-label="主导航">
+        <a href="#findings">核心结论</a>
+        <a href="#figures">图表复现</a>
+        <a href="#explorer">交互探索</a>
+        <a href="#quality">品质机制</a>
+        <a href="#methods">方法质控</a>
+      </nav>
+      <div class="header-actions">
+        <a class="button button-ghost button-small" data-repo-link href="#methods">仓库</a>
+        <a class="button button-light button-small" href="#explorer">进入交互图</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="top">
+      <div class="hero-orbs" aria-hidden="true"><span></span><span></span><span></span></div>
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="live-dot"></span> AI4S 文献复现 · Yang et al. 2025</div>
+          <h1>水晶蜜柚的<span>粒化、代谢组</span><br>与果实品质证据</h1>
+          <p class="hero-lead">从“关溪蜜柚花粉异花授粉”出发，复算 0 / 50 / 80 天汁胞差异代谢物峰面积，连接苯丙烷–木质素、类黄酮与糖类信号，并保留每一个数字的证据来源。</p>
+          <div class="hero-actions">
+            <a class="button button-accent" href="#explorer">打开 235 点交互火山图 <span aria-hidden="true">↗</span></a>
+            <a class="button button-outline-light" href="#figures">查看 6 张复现图</a>
+          </div>
+          <div class="hero-trust">
+            <span>✓ 原始补充表逐行解析</span>
+            <span>✓ 自动 QA 门禁</span>
+            <span>✓ 可下载清洗数据</span>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-label="研究证据链示意">
+          <div class="visual-card visual-card-main">
+            <div class="visual-topline"><span>研究证据链</span><span class="status-pill status-teal">TRACEABLE</span></div>
+            <svg viewBox="0 0 520 360" role="img" aria-label="从花粉处理到代谢组、基因与粒化表型的证据链">
+              <defs>
+                <linearGradient id="heroLine" x1="0" x2="1"><stop stop-color="#64d8ca"/><stop offset="1" stop-color="#f6cf71"/></linearGradient>
+                <filter id="soft"><feGaussianBlur stdDeviation="7"/></filter>
+              </defs>
+              <path d="M92 85 C160 50 200 130 260 120 S365 68 428 98" fill="none" stroke="url(#heroLine)" stroke-width="4" stroke-linecap="round" stroke-dasharray="8 10"/>
+              <path d="M92 180 C165 178 205 148 260 166 S365 212 428 178" fill="none" stroke="url(#heroLine)" stroke-width="4" stroke-linecap="round" stroke-dasharray="8 10"/>
+              <path d="M92 272 C160 312 220 244 280 258 S370 306 428 260" fill="none" stroke="url(#heroLine)" stroke-width="4" stroke-linecap="round" stroke-dasharray="8 10"/>
+              <circle cx="91" cy="82" r="30" fill="rgba(255,255,255,.12)" stroke="#83e5d9" stroke-width="2"/>
+              <text x="91" y="78" text-anchor="middle" class="svg-label">异花</text><text x="91" y="97" text-anchor="middle" class="svg-label">授粉</text>
+              <circle cx="91" cy="180" r="30" fill="rgba(255,255,255,.12)" stroke="#f6cf71" stroke-width="2"/>
+              <text x="91" y="176" text-anchor="middle" class="svg-label">LC-MS</text><text x="91" y="195" text-anchor="middle" class="svg-label">峰面积</text>
+              <circle cx="91" cy="275" r="30" fill="rgba(255,255,255,.12)" stroke="#8fd2ff" stroke-width="2"/>
+              <text x="91" y="271" text-anchor="middle" class="svg-label">RNA-seq</text><text x="91" y="290" text-anchor="middle" class="svg-label">通路</text>
+
+              <g transform="translate(208 35)"><rect width="116" height="78" rx="20" fill="rgba(255,255,255,.12)" stroke="rgba(255,255,255,.25)"/><text x="58" y="34" text-anchor="middle" class="svg-big">235</text><text x="58" y="57" text-anchor="middle" class="svg-sub">差异代谢物</text></g>
+              <g transform="translate(348 61)"><rect width="130" height="82" rx="20" fill="rgba(246,207,113,.14)" stroke="rgba(246,207,113,.48)"/><text x="65" y="35" text-anchor="middle" class="svg-big gold">80 d</text><text x="65" y="58" text-anchor="middle" class="svg-sub">CK 明显粒化</text></g>
+
+              <g transform="translate(205 145)"><rect width="116" height="78" rx="20" fill="rgba(255,255,255,.12)" stroke="rgba(255,255,255,.25)"/><text x="58" y="34" text-anchor="middle" class="svg-big">6</text><text x="58" y="57" text-anchor="middle" class="svg-sub">核心图复现</text></g>
+              <g transform="translate(347 142)"><rect width="132" height="82" rx="20" fill="rgba(255,255,255,.12)" stroke="rgba(255,255,255,.25)"/><text x="66" y="35" text-anchor="middle" class="svg-big">49/54</text><text x="66" y="58" text-anchor="middle" class="svg-sub">木质素 DEG ↓</text></g>
+
+              <g transform="translate(205 238)"><rect width="116" height="78" rx="20" fill="rgba(255,255,255,.12)" stroke="rgba(255,255,255,.25)"/><text x="58" y="34" text-anchor="middle" class="svg-big">p&lt;10⁻⁸</text><text x="58" y="57" text-anchor="middle" class="svg-sub">时间分布差异</text></g>
+              <g transform="translate(346 236)"><rect width="134" height="82" rx="20" fill="rgba(100,216,202,.14)" stroke="rgba(100,216,202,.5)"/><text x="67" y="35" text-anchor="middle" class="svg-big">延迟</text><text x="67" y="58" text-anchor="middle" class="svg-sub">T 果实粒化</text></g>
+              <circle cx="486" cy="19" r="4" fill="#74eee0"/><circle cx="24" cy="334" r="3" fill="#f6cf71"/>
+            </svg>
+            <div class="visual-caption"><span>数字来源：补充表复算 / 论文公开摘要</span><span>DOI: 10.1016/j.postharvbio.2025.113831</span></div>
+          </div>
+          <div class="floating-chip chip-one"><strong>17 · 42 · 176</strong><span>0 / 50 / 80 d 行数</span></div>
+          <div class="floating-chip chip-two"><strong>+1.32 → −1.18</strong><span>log2FC 中位数反转</span></div>
+        </div>
+      </div>
+      <div class="hero-stats">
+        <div><strong id="hero-total">235</strong><span>补充差异代谢物</span></div>
+        <div><strong id="hero-time-counts">17 / 42 / 176</strong><span>0 / 50 / 80 d 样本行数</span></div>
+        <div><strong id="hero-kw-p">5.59×10⁻⁹</strong><span>Kruskal–Wallis p</span></div>
+        <div><strong id="hero-deg">49 / 54</strong><span>木质素相关 DEG 下调</span></div>
+      </div>
+    </section>
+
+    <section class="section section-cream" id="findings">
+      <div class="section-heading">
+        <div><span class="section-kicker">Executive readout</span><h2>先看四个能站得住的结论</h2></div>
+        <p>每张结论卡都区分“论文已报告”与“本次从补充表复算”。这两个层级不会混写。</p>
+      </div>
+      <div class="finding-grid">
+        <article class="finding-card finding-coral">
+          <div class="finding-number">01</div>
+          <span class="evidence-tag reported">论文报告</span>
+          <h3>80 天时，CK 汁胞明显粒化</h3>
+          <p>原文图 1 与摘要显示：自花授粉 CK 果实到 <strong>80 d</strong> 出现明显汁胞粒化；异花授粉 T 果实的粒化显著延迟。</p>
+          <div class="finding-foot">证据：形态照片 + 摘要结论</div>
+        </article>
+        <article class="finding-card finding-teal">
+          <div class="finding-number">02</div>
+          <span class="evidence-tag recomputed">补充表复算</span>
+          <h3>235 个差异代谢物，时间结构很不均衡</h3>
+          <p>补充表 S1 共 <strong>17 + 42 + 176 = 235</strong> 行；论文摘要另报告涉及 <strong>42 个类别</strong>。二者名称相近，数字含义不同。</p>
+          <div class="finding-foot">证据：S1-1 / S1-2 / S1-3 逐行解析</div>
+        </article>
+        <article class="finding-card finding-blue">
+          <div class="finding-number">03</div>
+          <span class="evidence-tag recomputed">补充表复算</span>
+          <h3>0–50 d 以处理组上调为主，80 d 反转</h3>
+          <p>Day 0 为 <strong>15↑ / 2↓</strong>，Day 50 为 <strong>36↑ / 6↓</strong>；Day 80 变为 <strong>70↑ / 106↓</strong>。三时点 log2FC 分布差异的 KW p = <strong id="finding-kw-p">5.59×10⁻⁹</strong>。</p>
+          <div class="finding-foot">证据：基于组均峰面积的二次统计</div>
+        </article>
+        <article class="finding-card finding-gold">
+          <div class="finding-number">04</div>
+          <span class="evidence-tag mixed">报告 + 复算</span>
+          <h3>酚类/木质素信号减弱，黄酮与糖信号增强</h3>
+          <p>T 80 d 的 <strong>Ferulic Acid</strong> 为 log2FC <strong id="finding-ferulic">−4.47</strong>，<strong>3-O-p-Coumaroylquinic acid</strong> 为 <strong id="finding-cqa">−4.29</strong>；黄酮模块中位 <strong id="finding-flavonoid">+1.72</strong>，糖模块 <strong id="finding-sugar">+0.75</strong>。</p>
+          <div class="finding-foot">证据：S1-3 + 摘要 DEG 结论</div>
+        </article>
+      </div>
+      <div class="callout-strip">
+        <div class="callout-icon">i</div>
+        <p><strong>一句话机制链：</strong>T 授粉后，文献报告 54 个木质素相关 DEG 中 49 个（90.7%）下调；Day 80 补充表中酚类/木质素前体也显著降低，同时黄酮与葡萄糖/果糖峰面积升高。两条证据方向一致，但峰面积不能直接当作 SSC 或甜度含量。</p>
+      </div>
+    </section>
+
+    <section class="section section-white" id="figures">
+      <div class="section-heading">
+        <div><span class="section-kicker">Figure-by-figure reproduction</span><h2>六张核心图的复现与证据级别</h2></div>
+        <p>图 1、2、3、6 以原文公开图注/描述做重绘或数字化；图 4、5 以 235 行补充表复算。每张图都带明确的证据标签。</p>
+      </div>
+      <div class="figure-grid">
+        <article class="figure-card figure-wide">
+          <div class="figure-card-head"><span class="fig-no">Fig. 1</span><span class="status-pill status-orange">描述重绘</span></div>
+          <button class="figure-zoom" data-lightbox="assets/figures/fig1_granulation_timeline.svg" data-title="Fig. 1｜粒化表型时间线" data-caption="依据 Yang 等（2025）公开摘要与图 1 描述重绘，用于解释 CK/T 在 0、50、80 d 的粒化差异；没有在网页中再分发出版社原始照片。">
+            <img src="assets/figures/fig1_granulation_timeline.svg" alt="水晶蜜柚 CK 与异花授粉 T 在 0、50、80 天的粒化表型重绘时间线">
+          </button>
+          <p>核心信息：80 d CK 明显粒化，T 果实粒化延迟。重绘只表达原文观察结论，不进行表型评分。</p>
+        </article>
+
+        <article class="figure-card">
+          <div class="figure-card-head"><span class="fig-no">Fig. 2</span><span class="status-pill status-blue">近似数字化</span></div>
+          <button class="figure-zoom" data-lightbox="assets/figures/fig2_pca_digitized.svg" data-title="Fig. 2｜PCA 得分平面近似数字化" data-caption="从出版社公开图 2 的坐标轴数字化 21 个样点，读数不确定性约 ±0.8 个得分单位。该图只用于复现聚类格局，不能替代原始 PCA 得分矩阵。">
+            <img src="assets/figures/fig2_pca_digitized.svg" alt="从论文图 2 近似数字化的 PCA 得分图，包含 CK0d、T0d、CK50d、T50d、CK80d、T80d 与 QC 样点" loading="lazy">
+          </button>
+          <p>PC1 = 24.23%，PC2 = 22.00%。QC 紧密聚类；80 d CK（点 13–15）向右侧分散。</p>
+        </article>
+
+        <article class="figure-card">
+          <div class="figure-card-head"><span class="fig-no">Fig. 3</span><span class="status-pill status-violet">标注值转绘</span></div>
+          <button class="figure-zoom" data-lightbox="assets/figures/fig3_oplsda_intercepts.svg" data-title="Fig. 3｜OPLS-DA 置换检验摘要" data-caption="按原文图 3 直接标注的 R²/Q² 截距与观测 R²=1.0 转绘。complete permutation point table 未随补充材料公开，因此不复原点云。">
+            <img src="assets/figures/fig3_oplsda_intercepts.svg" alt="三组比较的 OPLS-DA 置换检验 R² 与 Q² 截距摘要图" loading="lazy">
+          </button>
+          <p>三组观测 R² 均为 1.0；Q² 截距分别为 −1.78、−1.21、−1.72。</p>
+        </article>
+
+        <article class="figure-card figure-wide">
+          <div class="figure-card-head"><span class="fig-no">Fig. 4</span><span class="status-pill status-teal">补充表复算</span></div>
+          <button class="figure-zoom" data-lightbox="assets/figures/fig4_volcano_235.svg" data-title="Fig. 4｜235 个差异代谢物火山图复算" data-caption="基于补充表 S1-1 至 S1-3 的 235 行组均峰面积、p 值与 VIP 复算 log2FC 与 −log10 p。原文图 4 的全特征点云约含 2 万特征，补充表未提供完整矩阵，因此本图不宣称逐点复制原文。">
+            <img src="assets/figures/fig4_volcano_235.svg" alt="0、50、80 天 T 对 CK 的 235 个差异代谢物复算火山图" loading="lazy">
+          </button>
+          <p>原文图 4 全特征计数另表保存：Day 0 为 497↑/823↓，Day 50 为 1200↑/1389↓，Day 80 为 2251↑/2965↓。本图展示的是补充表筛选后的 235 行。</p>
+        </article>
+
+        <article class="figure-card">
+          <div class="figure-card-head"><span class="fig-no">Fig. 5</span><span class="status-pill status-gold">模块证据图</span></div>
+          <button class="figure-zoom" data-lightbox="assets/figures/fig5_module_heatmap.svg" data-title="Fig. 5｜代谢模块证据热图" data-caption="原文图 5 的 KEGG 富集 GeneRatio/padj 明细未随补充表公开，因此本复现不伪造气泡坐标，改用补充表计算透明关键词模块的中位 log2FC、n 与上下调计数。">
+            <img src="assets/figures/fig5_module_heatmap.svg" alt="0、50、80 天各代谢模块中位 log2FC 热图" loading="lazy">
+          </button>
+          <p>Day 80：苯丙烷/木质素模块 18/23 下调，中位 −1.89；黄酮模块 6/9 上调，中位 +1.72。</p>
+        </article>
+
+        <article class="figure-card">
+          <div class="figure-card-head"><span class="fig-no">Fig. 6</span><span class="status-pill status-coral">机制摘要重绘</span></div>
+          <button class="figure-zoom" data-lightbox="assets/figures/fig6_mechanism_summary.svg" data-title="Fig. 6｜苯丙烷–木质素机制证据图" data-caption="将论文报告的木质素相关 DEG 下调（49/54，90.7%）与补充表 Day 80 关键代谢物重算值放在同一机制图中。由于缺少原始 RNA-seq counts，本图不是原文逐基因热图的独立复算。">
+            <img src="assets/figures/fig6_mechanism_summary.svg" alt="异花授粉抑制苯丙烷木质素途径并提高黄酮和糖信号的机制摘要图" loading="lazy">
+          </button>
+          <p>PAL、C4H、4CL、CCR、F5H、CAD、POD 等基因家族整体下调；Ferulic Acid、3-O-p-Coumaroylquinic acid 等酚类显著降低。</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section section-mint" id="explorer">
+      <div class="section-heading">
+        <div><span class="section-kicker">Interactive evidence explorer</span><h2>交互查看 235 个差异代谢物</h2></div>
+        <p>切换贮藏时间、上下调、代谢模块或搜索名称；点击火山图点或表格行可查看完整峰面积与统计量，并可下载当前筛选结果。</p>
+      </div>
+
+      <div class="explorer-shell">
+        <aside class="filter-panel" aria-label="火山图筛选器">
+          <div class="filter-head"><span>筛选器</span><button class="text-button" id="reset-filters" type="button">重置</button></div>
+          <div class="filter-group">
+            <label>贮藏时间</label>
+            <div class="segmented" id="time-tabs" role="group" aria-label="选择贮藏时间">
+              <button type="button" data-time="0">0 d <small>17</small></button>
+              <button type="button" data-time="50">50 d <small>42</small></button>
+              <button type="button" data-time="80" class="active">80 d <small>176</small></button>
+            </div>
+          </div>
+          <div class="filter-group">
+            <label>调控方向</label>
+            <div class="segmented segmented-two" id="direction-tabs" role="group" aria-label="选择调控方向">
+              <button type="button" data-direction="all" class="active">全部</button>
+              <button type="button" data-direction="Up">上调</button>
+              <button type="button" data-direction="Down">下调</button>
+            </div>
+          </div>
+          <div class="filter-group">
+            <label for="module-filter">代谢模块（探索性）</label>
+            <select id="module-filter"><option value="all">全部模块</option></select>
+          </div>
+          <div class="filter-group">
+            <label for="metabolite-search">搜索代谢物</label>
+            <div class="search-wrap"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m16.5 16.5 4 4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><input id="metabolite-search" type="search" placeholder="如 ferulic、glucose、lonicerin"></div>
+          </div>
+          <label class="check-row"><input id="key-only" type="checkbox"><span>只看 10 个关键标志物</span></label>
+          <div class="filter-note"><strong>读数提示</strong><span>点大小 = VIP；虚线 = p 0.05；x 轴 = log2(T/CK 峰面积)。</span></div>
+        </aside>
+
+        <div class="explorer-main">
+          <div class="explorer-topbar">
+            <div>
+              <span class="mini-label">当前视图</span>
+              <h3 id="explorer-title">Day 80 · T80d vs CK80d</h3>
+            </div>
+            <button class="button button-dark button-small" id="download-filtered" type="button">下载当前 CSV ↓</button>
+          </div>
+          <div class="summary-chips" id="filter-summary" aria-live="polite"></div>
+          <div class="chart-wrap volcano-wrap">
+            <svg id="volcano-svg" viewBox="0 0 920 500" role="img" aria-label="可交互差异代谢物火山图"></svg>
+            <div id="volcano-tooltip" class="chart-tooltip" hidden></div>
+          </div>
+          <div id="metabolite-detail" class="detail-card" hidden></div>
+        </div>
+      </div>
+
+      <div class="table-card">
+        <div class="table-toolbar">
+          <div><strong>差异代谢物明细</strong><span id="table-count">正在载入…</span></div>
+          <div class="table-legend"><span><i class="dot up"></i>上调</span><span><i class="dot down"></i>下调</span></div>
+        </div>
+        <div class="table-scroll" tabindex="0" aria-label="差异代谢物表格，可滚动">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th><button type="button" data-sort="metabolite">代谢物</button></th>
+                <th><button type="button" data-sort="module_label">模块</button></th>
+                <th><button type="button" data-sort="direction">方向</button></th>
+                <th><button type="button" data-sort="log2fc">log2FC</button></th>
+                <th><button type="button" data-sort="fold_change">Fold change</button></th>
+                <th><button type="button" data-sort="p_value">p 值</button></th>
+                <th><button type="button" data-sort="vip">VIP</button></th>
+                <th>CK 峰面积</th>
+                <th>T 峰面积</th>
+              </tr>
+            </thead>
+            <tbody id="metabolite-table-body"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-white" id="quality">
+      <div class="section-heading">
+        <div><span class="section-kicker">Quality &amp; mechanism</span><h2>把峰面积翻译成“品质相关证据”</h2></div>
+        <p>这里把代谢物分成苯丙烷/木质素、类黄酮、糖类等模块。分类是透明的关键词规则；品质解释仍以相对峰面积为前提。</p>
+      </div>
+
+      <div class="quality-layout">
+        <div class="quality-chart-card">
+          <div class="card-heading"><div><span class="mini-label">Day 80 · 关键标志物</span><h3>Key marker effect size</h3></div><span class="status-pill status-teal">RECOMPUTED</span></div>
+          <div class="chart-wrap marker-wrap"><svg id="marker-chart" viewBox="0 0 720 470" role="img" aria-label="Day 80 关键品质与木质素相关标志物的 log2FC 横向条形图"></svg></div>
+          <p class="chart-note">点击条形可跳转到上方交互探索器并自动搜索该代谢物。峰面积是相对 MS 响应，不等同于 Brix、可滴定酸、硬度或感官评分。</p>
+        </div>
+
+        <div class="quality-table-card">
+          <div class="card-heading"><div><span class="mini-label">Day 80 · 模块聚合</span><h3>品质相关模块读数</h3></div><span class="status-pill status-blue">EXPLORATORY</span></div>
+          <div class="table-scroll compact">
+            <table class="data-table quality-table">
+              <thead><tr><th>模块</th><th>n</th><th>↑ / ↓</th><th>中位 log2FC</th><th>如何理解</th></tr></thead>
+              <tbody id="quality-table-body"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <div class="evidence-compare">
+        <article class="evidence-column reported-column">
+          <span class="evidence-tag reported">REPORTED · 论文转录组 / 表型</span>
+          <h3>基因与表型层</h3>
+          <ul>
+            <li><strong>49 / 54（90.7%）</strong>木质素相关 DEG 在 T 果实中下调。</li>
+            <li>涉及 <strong>PAL、C4H、CCR、F5H、POD</strong> 等苯丙烷/木质素基因家族。</li>
+            <li>T 果实木质素积累减弱，<strong>80 d 粒化延迟</strong>。</li>
+            <li>摘要指出 <strong>kaempferol 3-O-robinobioside</strong> 与 <strong>lonicerin</strong> 等黄酮上调。</li>
+          </ul>
+        </article>
+        <div class="compare-arrow" aria-hidden="true">→</div>
+        <article class="evidence-column recomputed-column">
+          <span class="evidence-tag recomputed">RECOMPUTED · 补充表峰面积</span>
+          <h3>代谢物层</h3>
+          <ul>
+            <li><strong>Ferulic Acid：</strong><span id="mechanism-ferulic">−4.47</span>，p = 0.0195，VIP = 1.73。</li>
+            <li><strong>3-O-p-Coumaroylquinic acid：</strong><span id="mechanism-cqa">−4.29</span>，p = 0.0011，VIP = 1.60。</li>
+            <li><strong>Kaempferol 3-O-robinobioside：</strong><span id="mechanism-kaempferol">+2.27</span>；<strong>Lonicerin：</strong><span id="mechanism-lonicerin">+2.29</span>。</li>
+            <li><strong>D-Glucose：</strong><span id="mechanism-glucose">+1.40</span>；<strong>Fructose：</strong><span id="mechanism-fructose">+1.74</span>。</li>
+          </ul>
+        </article>
+      </div>
+
+      <div class="pca-explorer-grid">
+        <div class="pca-interactive-card">
+          <div class="card-heading"><div><span class="mini-label">Fig. 2 交互版</span><h3>PCA 分组与样点</h3></div><span class="status-pill status-blue">DIGITIZED</span></div>
+          <div id="pca-groups" class="pca-groups" aria-label="PCA 分组显示开关"></div>
+          <div class="chart-wrap pca-wrap"><svg id="pca-svg" viewBox="0 0 860 470" role="img" aria-label="交互 PCA 得分图"></svg><div id="pca-tooltip" class="chart-tooltip" hidden></div></div>
+          <p class="chart-note">数字来自出版社公开图 2 的近似数字化（约 ±0.8 得分单位）。其作用是比较分组格局，不是重新执行 PCA。</p>
+        </div>
+        <div class="schema-card">
+          <div class="card-heading"><div><span class="mini-label">For your own experiment</span><h3>换成本科题原始数据怎么跑</h3></div><span class="status-pill status-gold">NEXT STEP</span></div>
+          <ol class="next-steps">
+            <li><strong>准备重复级峰面积矩阵</strong><span>每行一个样本：sample_id、group、storage_day、replicate + 代谢物列。</span></li>
+            <li><strong>准备果实品质表</strong><span>按 sample_id 对齐：粒化指数、出汁率、硬度、SSC、TA、固酸比。</span></li>
+            <li><strong>衔接多变量与相关分析</strong><span>QC 归一化、PCA/OPLS-DA、VIP、差异检验，再计算代谢物–品质 Spearman 相关。</span></li>
+            <li><strong>保留审计记录</strong><span>每步写入输入哈希、参数、QA 状态与输出清单；只有通过门禁的版本才可发布。</span></li>
+          </ol>
+          <a class="button button-dark button-small" data-repo-link href="#methods">打开仓库与模板 ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-dark" id="methods">
+      <div class="section-heading section-heading-dark">
+        <div><span class="section-kicker">Workflow, skill &amp; QA</span><h2>这不是一张“做出来的图”，而是一条可重跑工作流</h2></div>
+        <p>自建 SKILL 定义输入、步骤、质控和输出；分析脚本执行后留下清洗表、图、JSON、运行日志与哈希。</p>
+      </div>
+
+      <div class="workflow-steps">
+        <div class="workflow-step"><span>01</span><div><strong>提取</strong><p>从补充材料 DOCX 的 Word XML 表格解析 17 / 42 / 176 行，去除千分位并写出 CSV。</p></div></div>
+        <div class="workflow-step"><span>02</span><div><strong>质控</strong><p>检查字段、重复键、峰面积非负、p 值范围、VIP ≥ 1、方向一致性以及预期行数。</p></div></div>
+        <div class="workflow-step"><span>03</span><div><strong>定量与检验</strong><p>计算 log2FC 与 fold change；补充检验采用 tie-corrected KW 与 Holm 校正 Mann–Whitney。</p></div></div>
+        <div class="workflow-step"><span>04</span><div><strong>模块与图表</strong><p>按透明关键词规则归类，生成 6 张带证据等级的 SVG、交互数据和网页。</p></div></div>
+        <div class="workflow-step"><span>05</span><div><strong>验证</strong><p>运行单元测试、输出完整性校验、官方 skill-creator validator 与浏览器桌面/移动端巡检。</p></div></div>
+        <div class="workflow-step"><span>06</span><div><strong>发布</strong><p>GitHub Actions 将静态站点发布到 GitHub Pages；数据、SKILL、日志与引用一并保留在仓库。</p></div></div>
+      </div>
+
+      <div class="methods-grid">
+        <div class="code-card">
+          <div class="code-head"><span>可重跑命令</span><span class="code-dots"><i></i><i></i><i></i></span></div>
+          <pre><code><span class="c-muted"># 1. 解析论文补充材料（本地 DOCX）</span>
+npm run extract -- work/reference/mmc1.docx data/differential_metabolites.csv
+
+<span class="c-muted"># 2. 调用自建 SKILL 执行分析</span>
+npm run analyze
+
+<span class="c-muted"># 3. 生成图与网页数据</span>
+npm run build
+
+<span class="c-muted"># 4. 测试、输出校验与 SKILL 校验</span>
+npm test &amp;&amp; npm run verify
+python quick_validate.py skills/crystal-pomelo-metabolomics</code></pre>
+        </div>
+
+        <div class="qa-card">
+          <div class="qa-head"><div><span class="mini-label">Quality gates</span><h3>自动质控结果</h3></div><span id="qa-status" class="qa-badge">PASS</span></div>
+          <div class="qa-grid">
+            <div><span>输入行数</span><strong id="qa-rows">235</strong><small>0 / 50 / 80 d = 17 / 42 / 176</small></div>
+            <div><span>方向一致</span><strong id="qa-direction">100%</strong><small>reported = recomputed</small></div>
+            <div><span>VIP / p 值</span><strong id="qa-thresholds">全部通过</strong><small>VIP ≥ 1；0 ≤ p ≤ 1</small></div>
+            <div><span>输入哈希</span><strong id="qa-hash">e142e578…</strong><small>SHA-256，写入 QA JSON</small></div>
+          </div>
+          <div id="qa-checks" class="qa-checks"></div>
+        </div>
+      </div>
+
+      <div class="resource-row">
+        <a class="resource-card" href="docs/SKILL.md"><span class="resource-icon">SK</span><div><strong>自建 SKILL</strong><small>crystal-pomelo-metabolomics</small></div><span>↗</span></a>
+        <a class="resource-card" href="docs/reproduction_report.md"><span class="resource-icon">RP</span><div><strong>复现报告</strong><small>数据、方法、图注与限制</small></div><span>↗</span></a>
+        <a class="resource-card" href="data/summary.json"><span class="resource-icon">JS</span><div><strong>统计摘要</strong><small>summary.json</small></div><span>↗</span></a>
+        <a class="resource-card" href="data/cleaned_metabolites.csv"><span class="resource-icon">CSV</span><div><strong>清洗数据</strong><small>235 行定量结果</small></div><span>↗</span></a>
+        <a class="resource-card" href="docs/workflow_record.json"><span class="resource-icon">LOG</span><div><strong>调用记录</strong><small>参数、版本、QA、输出</small></div><span>↗</span></a>
+      </div>
+    </section>
+
+    <section class="section section-cream" id="limits">
+      <div class="section-heading">
+        <div><span class="section-kicker">Evidence boundary</span><h2>把“不能证明什么”也写清楚</h2></div>
+        <p>一篇合格的 AI4S 报告需要说明数据边界。下面这些限制直接进入 SKILL 的质量门禁和页面正文。</p>
+      </div>
+      <div id="limitations-list" class="limitations-grid"></div>
+      <div class="citation-box">
+        <div class="citation-mark">“</div>
+        <div><strong>核心文献</strong><p>Yang, J., Duan, M., Zhang, B., Shi, W., Yan, S., Li, X., Long, C., Liu, H., Guo, L., Zhang, H., &amp; Zhou, X. (2025). Metabolome and transcriptome analyses reveal that pollination with 'Guanxi' honey pomelo pollen alleviates the postharvest fruit granulation of 'crystal' honey pomelo. <em>Postharvest Biology and Technology, 230</em>, 113831.</p><a href="https://doi.org/10.1016/j.postharvbio.2025.113831" target="_blank" rel="noreferrer">https://doi.org/10.1016/j.postharvbio.2025.113831 ↗</a></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand"><span class="brand-mark small"><svg viewBox="0 0 48 48"><circle cx="24" cy="25" r="17" fill="#f4d88f" stroke="#d8f3ec" stroke-width="3"/><path d="M24 9C15 17 15 33 24 41C33 33 33 17 24 9Z" fill="#fff4cf"/></svg></span><div><strong>柚见组学 · AI4S 工作台</strong><p>面向真实科研需求的水晶蜜柚代谢组与果实品质可追溯复现。</p></div></div>
+      <div class="footer-links"><a href="#figures">图表复现</a><a href="#explorer">交互探索</a><a href="#methods">方法与质控</a><a data-repo-link href="#methods">GitHub 仓库</a></div>
+      <div class="footer-meta"><span>数据检索日期：2026-12-19</span><span>本页为独立科研复现，不代表期刊或作者官方页面；未在公开站点再分发出版社原始图照。</span></div>
+    </div>
+  </footer>
+
+  <dialog id="figure-dialog" class="figure-dialog">
+    <button class="dialog-close" type="button" aria-label="关闭大图">×</button>
+    <div class="dialog-body">
+      <div class="dialog-image"><img id="dialog-image" alt=""></div>
+      <div class="dialog-caption"><span class="status-pill status-teal">REPRODUCTION FIGURE</span><h3 id="dialog-title"></h3><p id="dialog-caption"></p></div>
+    </div>
+  </dialog>
+</body>
+</html>

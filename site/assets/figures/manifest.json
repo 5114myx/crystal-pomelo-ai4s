@@ -1,0 +1,35 @@
+{
+  "generatedAt": "2026-12-19T12:35:36.776Z",
+  "figures": [
+    {
+      "id": "fig1",
+      "file": "assets/figures/fig1_granulation_timeline.svg",
+      "status": "redrawn_schematic"
+    },
+    {
+      "id": "fig2",
+      "file": "assets/figures/fig2_pca_digitized.svg",
+      "status": "digitized_approximation"
+    },
+    {
+      "id": "fig3",
+      "file": "assets/figures/fig3_oplsda_intercepts.svg",
+      "status": "reported_intercepts"
+    },
+    {
+      "id": "fig4",
+      "file": "assets/figures/fig4_volcano_235.svg",
+      "status": "reanalyzed_supplement"
+    },
+    {
+      "id": "fig5",
+      "file": "assets/figures/fig5_module_heatmap.svg",
+      "status": "module_evidence_only"
+    },
+    {
+      "id": "fig6",
+      "file": "assets/figures/fig6_mechanism_summary.svg",
+      "status": "mechanism_summary"
+    }
+  ]
+}

@@ -1,0 +1,236 @@
+time_day,contrast,metabolite,control_group,treatment_group,control_mean_peak_area,treatment_mean_peak_area,p_value,vip,direction_reported
+0,T0d_vs_CK0d,Sibiricose A5,CK0d,T0d,12173,41143,0.0037,1.78,Up
+0,T0d_vs_CK0d,L-Homoserine,CK0d,T0d,13235,4296,0.0142,1.24,Down
+0,T0d_vs_CK0d,Ala-Gln,CK0d,T0d,38620,23777,0.015,1.8,Down
+0,T0d_vs_CK0d,3-Hydroxyanthranilic Acid,CK0d,T0d,22947,56273,0.0165,1.56,Up
+0,T0d_vs_CK0d,1-O-Galloyl-D-glucose,CK0d,T0d,47377,104187,0.0204,1.15,Up
+0,T0d_vs_CK0d,Lonicerin,CK0d,T0d,217667,656900,0.0228,1.36,Up
+0,T0d_vs_CK0d,8-Gingerol,CK0d,T0d,20503,46283,0.0231,1.9,Up
+0,T0d_vs_CK0d,Methylenesuccinic acid,CK0d,T0d,217000,645800,0.0332,1.67,Up
+0,T0d_vs_CK0d,Tricin O-saccharic acid,CK0d,T0d,64407,319433,0.036,1.01,Up
+0,T0d_vs_CK0d,Kaempferol-dihexoside-rhamnoside,CK0d,T0d,42090,90733,0.0364,1.73,Up
+0,T0d_vs_CK0d,Vanillic acid,CK0d,T0d,53227,133297,0.0376,1.39,Up
+0,T0d_vs_CK0d,Cyclo(Tyr-Ala),CK0d,T0d,14854,43193,0.0386,2.29,Up
+0,T0d_vs_CK0d,Hesperidin,CK0d,T0d,11689,146010,0.0405,2.73,Up
+0,T0d_vs_CK0d,D-Glucose 1-phosphate,CK0d,T0d,877100,1339000,0.0433,1.35,Up
+0,T0d_vs_CK0d,"3,4-Dihydroxyphenylacetic acid",CK0d,T0d,39333,102140,0.0461,1.37,Up
+0,T0d_vs_CK0d,Maltotriitol,CK0d,T0d,1068533,1744333,0.0467,1.03,Up
+0,T0d_vs_CK0d,Neohesperidin,CK0d,T0d,33170,279667,0.0499,2.54,Up
+50,T50d_vs_CK50d,"di-C,C-hexosyl-apigenin",CK50d,T50d,1923333,3637667,0.0025,1.32,Up
+50,T50d_vs_CK50d,"Apigenin-6,8-di-C-glycoside",CK50d,T50d,4952000,8874667,0.0034,1.31,Up
+50,T50d_vs_CK50d,Ergothioneine,CK50d,T50d,160867,73520,0.0058,2.14,Down
+50,T50d_vs_CK50d,Isoorientin,CK50d,T50d,9579,36273,0.0063,1.91,Up
+50,T50d_vs_CK50d,L-Homoserine,CK50d,T50d,8597,2246,0.0064,1.44,Down
+50,T50d_vs_CK50d,Quercetin 7-O-rutinoside,CK50d,T50d,37250,133913,0.0072,1.99,Up
+50,T50d_vs_CK50d,Lysope 18:1,CK50d,T50d,705200,1496000,0.0072,1.09,Up
+50,T50d_vs_CK50d,Isohemiphloin,CK50d,T50d,21120,52123,0.0101,1.66,Up
+50,T50d_vs_CK50d,C-pentosyl-chrysoeriol O-hexoside,CK50d,T50d,40493,89697,0.0109,1.48,Up
+50,T50d_vs_CK50d,Picramnioside F,CK50d,T50d,181533,294233,0.0136,1.13,Up
+50,T50d_vs_CK50d,Apigenin C-glucoside,CK50d,T50d,90573,270867,0.0139,1.7,Up
+50,T50d_vs_CK50d,Rutin hydrate,CK50d,T50d,6625,25907,0.0155,2.4,Up
+50,T50d_vs_CK50d,LysoPC 20:0 (2n isomer),CK50d,T50d,7478,26873,0.0188,1.83,Up
+50,T50d_vs_CK50d,LysoPE 18:2 (2n isomer),CK50d,T50d,162600,333433,0.0189,1.12,Up
+50,T50d_vs_CK50d,2-Methoxyhexadecanoate,CK50d,T50d,4013333,5713667,0.0204,1.14,Up
+50,T50d_vs_CK50d,Eriocitrin,CK50d,T50d,15250,33897,0.0225,1.35,Up
+50,T50d_vs_CK50d,LysoPC 18:1 (2n isomer),CK50d,T50d,1288200,4215667,0.0229,1.61,Up
+50,T50d_vs_CK50d,LPC(1-acyl 18:1),CK50d,T50d,1041000,3508333,0.0236,1.64,Up
+50,T50d_vs_CK50d,D-Xylulose 5-phosphate,CK50d,T50d,2425333,1830667,0.0247,1.02,Down
+50,T50d_vs_CK50d,Orientin,CK50d,T50d,4811,23263,0.0254,2.11,Up
+50,T50d_vs_CK50d,LysoPC 15:1,CK50d,T50d,11564,25850,0.0278,1.27,Up
+50,T50d_vs_CK50d,D-Tagatose,CK50d,T50d,2556667,3986000,0.0305,2.16,Up
+50,T50d_vs_CK50d,Inositol,CK50d,T50d,1579333,2619333,0.0311,2.45,Up
+50,T50d_vs_CK50d,Cinnamyl acetate,CK50d,T50d,64733,96173,0.0327,1.79,Up
+50,T50d_vs_CK50d,Isovitexin,CK50d,T50d,470600,1522000,0.0342,1.95,Up
+50,T50d_vs_CK50d,Quercetin-3-O-neohesperidoside,CK50d,T50d,41707,106637,0.036,1.45,Up
+50,T50d_vs_CK50d,4-Acetamidobutyric Acid,CK50d,T50d,379033,497533,0.0361,1.53,Up
+50,T50d_vs_CK50d,LysoPC 20:4,CK50d,T50d,53517,169037,0.0361,1.66,Up
+50,T50d_vs_CK50d,2-Ethyl-3-hydroxy-4H-pyran-4-one,CK50d,T50d,82913,138100,0.038,1.9,Up
+50,T50d_vs_CK50d,Lysope 16:0,CK50d,T50d,1497333,2777667,0.0397,1.08,Up
+50,T50d_vs_CK50d,Phloretic acid,CK50d,T50d,61010,84470,0.0404,1.85,Up
+50,T50d_vs_CK50d,Sec-O-Glucosylhamaudol,CK50d,T50d,10111,26296,0.041,1.72,Up
+50,T50d_vs_CK50d,Cyanidin O-rutinoside,CK50d,T50d,729300,2226333,0.0426,1.66,Up
+50,T50d_vs_CK50d,Vitexin,CK50d,T50d,473033,1417000,0.0437,1.78,Up
+50,T50d_vs_CK50d,Dibutyl phthalate,CK50d,T50d,13816667,16846667,0.0447,1.3,Up
+50,T50d_vs_CK50d,L-2-Aminoadipic acid,CK50d,T50d,998733,452500,0.0455,1.27,Down
+50,T50d_vs_CK50d,Forsythoside I,CK50d,T50d,81803,40527,0.0458,1.56,Down
+50,T50d_vs_CK50d,LPC(1-acyl 18:2),CK50d,T50d,848933,2728667,0.0481,1.8,Up
+50,T50d_vs_CK50d,Rutin,CK50d,T50d,13009,40800,0.0486,1.77,Up
+50,T50d_vs_CK50d,Kaempferol-3-O-rutinoside,CK50d,T50d,575367,1586600,0.0488,1.53,Up
+50,T50d_vs_CK50d,LysoPC 18:3 (2n isomer),CK50d,T50d,1048500,2249000,0.0494,1.35,Up
+50,T50d_vs_CK50d,s7p,CK50d,T50d,133433,75993,0.0497,1.2,Down
+80,T80d_vs_CK80d,Paeonol,CK80d,T80d,111997,336533,0.0002,1.36,Up
+80,T80d_vs_CK80d,L-Phenylalanine,CK80d,T80d,19050000,54163333,0.0003,1.43,Up
+80,T80d_vs_CK80d,Benzamidine,CK80d,T80d,305567,897167,0.001,1.43,Up
+80,T80d_vs_CK80d,L-lysine,CK80d,T80d,310666667,75226667,0.001,1.91,Down
+80,T80d_vs_CK80d,3-O-p-Coumaroylquinic acid,CK80d,T80d,132793,6777,0.0011,1.6,Down
+80,T80d_vs_CK80d,L-(+)-Rhamnose Monohydrate,CK80d,T80d,45210,80837,0.0012,1.41,Up
+80,T80d_vs_CK80d,7-methylguanine,CK80d,T80d,4711333,13400000,0.0013,1.41,Up
+80,T80d_vs_CK80d,dATP,CK80d,T80d,20090,9455,0.0016,1.43,Down
+80,T80d_vs_CK80d,DL-Glutamine,CK80d,T80d,217266667,50660000,0.0017,1.92,Down
+80,T80d_vs_CK80d,p-Coumaraldehyde,CK80d,T80d,356233,1082500,0.0017,1.54,Up
+80,T80d_vs_CK80d,Lysine,CK80d,T80d,142933333,35786667,0.002,1.9,Down
+80,T80d_vs_CK80d,2-deoxyglucose-6-phosphate,CK80d,T80d,2612000,298267,0.002,1.86,Down
+80,T80d_vs_CK80d,Dl-Alanyl-glycine,CK80d,T80d,173633333,45373333,0.002,1.93,Down
+80,T80d_vs_CK80d,Glutamine,CK80d,T80d,316066667,74460000,0.0023,1.94,Down
+80,T80d_vs_CK80d,Purine,CK80d,T80d,29823,84783,0.0024,1.5,Up
+80,T80d_vs_CK80d,Phenprobamate,CK80d,T80d,18193,53437,0.0024,1.51,Up
+80,T80d_vs_CK80d,Gentiobiose,CK80d,T80d,192433,1046467,0.0026,2.19,Up
+80,T80d_vs_CK80d,4-Hydroxyisoleucine,CK80d,T80d,4794000,15703333,0.0029,1.7,Up
+80,T80d_vs_CK80d,D-Phenylalanine,CK80d,T80d,18050000,52526667,0.0033,1.46,Up
+80,T80d_vs_CK80d,HBOA,CK80d,T80d,14500000,40773333,0.0034,1.43,Up
+80,T80d_vs_CK80d,Tricin O-saccharic acid,CK80d,T80d,7848333,603267,0.0035,1.15,Down
+80,T80d_vs_CK80d,Rosmarinic acid-3'-O-glucoside,CK80d,T80d,1009400,111512,0.0036,1.57,Down
+80,T80d_vs_CK80d,3-Hydroxy-3-methyl butyric acid,CK80d,T80d,65330,139567,0.0037,1.4,Up
+80,T80d_vs_CK80d,D-glutamine,CK80d,T80d,187333333,44663333,0.0037,1.88,Down
+80,T80d_vs_CK80d,2-O-Caffeoylmalic acid,CK80d,T80d,75980,50527,0.0043,1.33,Down
+80,T80d_vs_CK80d,L-Glutamic acid,CK80d,T80d,48603333,123200000,0.0043,1.43,Up
+80,T80d_vs_CK80d,dUDP,CK80d,T80d,256833,22580,0.0044,1.23,Down
+80,T80d_vs_CK80d,"3-Hydroxy-3-Methylpentane-1,5-Dioic Acid",CK80d,T80d,624833,153275,0.0056,1.68,Down
+80,T80d_vs_CK80d,Ala-gly,CK80d,T80d,41943333,7238000,0.0057,1.95,Down
+80,T80d_vs_CK80d,Dl-Glutamic acid,CK80d,T80d,4334667,13443333,0.0057,1.67,Up
+80,T80d_vs_CK80d,Cinnamic Acid,CK80d,T80d,1058967,2882667,0.0057,1.44,Up
+80,T80d_vs_CK80d,"1,2-Benzenedicarboxylic acid",CK80d,T80d,179633,530500,0.0062,1.53,Up
+80,T80d_vs_CK80d,Mannitol,CK80d,T80d,26997,48393,0.0063,1.59,Up
+80,T80d_vs_CK80d,N-Acetyl-D-galactosamine,CK80d,T80d,101650,204533,0.0063,1.55,Up
+80,T80d_vs_CK80d,N-Acetyl-L-histidine,CK80d,T80d,82807,39217,0.0066,1.44,Down
+80,T80d_vs_CK80d,Kaempferol 3-O-robinobioside,CK80d,T80d,39123,189100,0.0069,1.9,Up
+80,T80d_vs_CK80d,Lariciresinol-4'-O-glucoside,CK80d,T80d,1368433,95990,0.0072,1.41,Down
+80,T80d_vs_CK80d,beta-L-Arabinose,CK80d,T80d,190900,477667,0.0078,1.62,Up
+80,T80d_vs_CK80d,1-O-b-D-glucopyranosyl sinapate,CK80d,T80d,21280000,2342333,0.0079,1.32,Down
+80,T80d_vs_CK80d,Isohyperoside,CK80d,T80d,5396000,2707333,0.0082,1.36,Down
+80,T80d_vs_CK80d,"5-Methoxy-N,N-dimethyltryptamine",CK80d,T80d,822133,58337,0.0083,1.29,Down
+80,T80d_vs_CK80d,Gluconolactone,CK80d,T80d,189967,385400,0.0085,1.77,Up
+80,T80d_vs_CK80d,L-Glutamine,CK80d,T80d,13820000,2106333,0.0087,1.81,Down
+80,T80d_vs_CK80d,L-aspartic Acid,CK80d,T80d,45850000,80206667,0.0089,1.44,Up
+80,T80d_vs_CK80d,Lonicerin,CK80d,T80d,81213,397233,0.0092,1.83,Up
+80,T80d_vs_CK80d,Koaburaside,CK80d,T80d,220870,6342,0.0093,1.87,Down
+80,T80d_vs_CK80d,1-O-beta-D-Glucopyranosyl sinapate,CK80d,T80d,24323333,2209333,0.0094,1.48,Down
+80,T80d_vs_CK80d,"2,2-Dimethylsuccinic acid",CK80d,T80d,7663333,1140000,0.0096,1.77,Down
+80,T80d_vs_CK80d,Sinapoyl O-hexoside,CK80d,T80d,276033,48037,0.01,1.34,Down
+80,T80d_vs_CK80d,Betaine,CK80d,T80d,20376667,11360000,0.0101,1.07,Down
+80,T80d_vs_CK80d,L-Cycloserine,CK80d,T80d,12070,24630,0.0103,1.47,Up
+80,T80d_vs_CK80d,Succinic acid,CK80d,T80d,11397667,1359000,0.0103,1.32,Down
+80,T80d_vs_CK80d,3alpha-Dihydrocadambine,CK80d,T80d,4616667,167227,0.0104,1.73,Down
+80,T80d_vs_CK80d,Butein,CK80d,T80d,258667,18473,0.0105,1.48,Down
+80,T80d_vs_CK80d,alpha-Ketoglutaric acid,CK80d,T80d,1650067,236000,0.0107,1.77,Down
+80,T80d_vs_CK80d,glutathione disulfide,CK80d,T80d,63847,15293,0.0107,1.39,Down
+80,T80d_vs_CK80d,Methylmalonate,CK80d,T80d,5038000,591200,0.0107,1.33,Down
+80,T80d_vs_CK80d,Sinapic acid-O-glucoside,CK80d,T80d,3097333,256067,0.011,1.52,Down
+80,T80d_vs_CK80d,Manninotriose,CK80d,T80d,26683,50943,0.0112,1.59,Up
+80,T80d_vs_CK80d,Adipic acid,CK80d,T80d,1741400,269067,0.0114,1.69,Down
+80,T80d_vs_CK80d,L-Arabinitol,CK80d,T80d,105377,40600,0.0119,1.56,Down
+80,T80d_vs_CK80d,Methionine sulfoxide,CK80d,T80d,1144033,93940,0.0121,1.69,Down
+80,T80d_vs_CK80d,Phellodenol H O-hexoside,CK80d,T80d,221500,95803,0.0126,1.04,Down
+80,T80d_vs_CK80d,"L-Gulono-1,4-lactone",CK80d,T80d,256667,403033,0.0129,1.47,Up
+80,T80d_vs_CK80d,Icariside E5,CK80d,T80d,1341067,97440,0.0131,1.52,Down
+80,T80d_vs_CK80d,Pseudouridine,CK80d,T80d,148100,36253,0.0138,1.76,Down
+80,T80d_vs_CK80d,Spermidine,CK80d,T80d,567533,1277667,0.014,1.03,Up
+80,T80d_vs_CK80d,Ziyuglycoside I,CK80d,T80d,11437,4870,0.0146,1.39,Down
+80,T80d_vs_CK80d,Pyridoxine,CK80d,T80d,44630,14082,0.0149,1.22,Down
+80,T80d_vs_CK80d,Pinoresinol-glucoside,CK80d,T80d,889633,87680,0.0155,1.09,Down
+80,T80d_vs_CK80d,dUMP,CK80d,T80d,1054733,474433,0.0157,1.1,Down
+80,T80d_vs_CK80d,L-Fucose,CK80d,T80d,113533,211467,0.0157,1.6,Up
+80,T80d_vs_CK80d,L-threo-3-Methylaspartate,CK80d,T80d,4097000,18066667,0.0162,1.71,Up
+80,T80d_vs_CK80d,7-O-Ethylmorroniside,CK80d,T80d,310700,36978,0.0163,1.59,Down
+80,T80d_vs_CK80d,"1,5-Anhydro-D-glucitol",CK80d,T80d,101563,199000,0.0163,1.57,Up
+80,T80d_vs_CK80d,D-Glucopyranose,CK80d,T80d,2585000,7117333,0.0169,1.72,Up
+80,T80d_vs_CK80d,2-Amino-3-hydroxypropionic acid,CK80d,T80d,1475667,2965333,0.0171,1.3,Up
+80,T80d_vs_CK80d,gamma-Glutamate-Cysteine,CK80d,T80d,15676,68177,0.0171,1.37,Up
+80,T80d_vs_CK80d,Ureidoisobutyric acid,CK80d,T80d,40280,7081,0.0174,1.81,Down
+80,T80d_vs_CK80d,methylApigenin C-pentoside,CK80d,T80d,112563,36893,0.0176,1.73,Down
+80,T80d_vs_CK80d,Caffeic acid O-glucoside,CK80d,T80d,486867,1199333,0.0176,1.34,Up
+80,T80d_vs_CK80d,D-Galactose,CK80d,T80d,4603333,11696667,0.018,1.7,Up
+80,T80d_vs_CK80d,(+)-epipinoresinol-4-O-beta-D-glucoside,CK80d,T80d,217900,26860,0.0182,1.11,Down
+80,T80d_vs_CK80d,Malonic acid,CK80d,T80d,330300,120970,0.0184,1.22,Down
+80,T80d_vs_CK80d,L-Cysteine-glutathione gisulfide,CK80d,T80d,108853,27997,0.0185,1.22,Down
+80,T80d_vs_CK80d,Ferulic Acid,CK80d,T80d,824467,37306,0.0195,1.73,Down
+80,T80d_vs_CK80d,2-Hydroxycinnamate,CK80d,T80d,72403,21075,0.0195,1.48,Down
+80,T80d_vs_CK80d,1-O-p-Coumaroyl quinic acid,CK80d,T80d,27487,7364,0.0198,1.33,Down
+80,T80d_vs_CK80d,MAG (18:1),CK80d,T80d,294323,19500,0.0202,1.65,Down
+80,T80d_vs_CK80d,O-Acetylserine,CK80d,T80d,68263,152467,0.0203,1.47,Up
+80,T80d_vs_CK80d,Magnoflorine,CK80d,T80d,656467,54489,0.0211,1.2,Down
+80,T80d_vs_CK80d,Uridine,CK80d,T80d,1556667,386100,0.0214,1.61,Down
+80,T80d_vs_CK80d,Vincamine,CK80d,T80d,722667,44173,0.0222,1.64,Down
+80,T80d_vs_CK80d,"D-Fructose 1,6-bisphosphate",CK80d,T80d,267367,128933,0.0222,1.65,Down
+80,T80d_vs_CK80d,Pipecolic acid,CK80d,T80d,245566667,117033333,0.0232,1.69,Down
+80,T80d_vs_CK80d,Phe-Phe,CK80d,T80d,61290,14045,0.0233,1.51,Down
+80,T80d_vs_CK80d,Delphinidin 3-sophoroside-5-rhamnoside,CK80d,T80d,94080,219367,0.0236,1.04,Up
+80,T80d_vs_CK80d,Cytidine,CK80d,T80d,503000,1526000,0.0239,1.2,Up
+80,T80d_vs_CK80d,Glutathione,CK80d,T80d,2623000,8182000,0.024,1.28,Up
+80,T80d_vs_CK80d,Aminomalonic acid,CK80d,T80d,341333,699800,0.0246,1.42,Up
+80,T80d_vs_CK80d,Cycloleucine,CK80d,T80d,309366667,115933333,0.0247,1.75,Down
+80,T80d_vs_CK80d,Sibiricose A3,CK80d,T80d,47763,17987,0.0247,1.48,Down
+80,T80d_vs_CK80d,2-Aminoisobutyric acid,CK80d,T80d,23123333,15566667,0.0248,1.42,Down
+80,T80d_vs_CK80d,N8-Acetylspermidine,CK80d,T80d,70527,37433,0.0249,1.12,Down
+80,T80d_vs_CK80d,alpha-D-Glucose,CK80d,T80d,6731667,19953333,0.0251,1.59,Up
+80,T80d_vs_CK80d,Sakuranetin,CK80d,T80d,386100,37233,0.0253,1.58,Down
+80,T80d_vs_CK80d,L-2-Aminoadipic acid,CK80d,T80d,1870667,413467,0.0265,1.63,Down
+80,T80d_vs_CK80d,L-Rhamnose,CK80d,T80d,101173,159333,0.0279,1.18,Up
+80,T80d_vs_CK80d,D-Xylulose,CK80d,T80d,100197,214667,0.028,1.49,Up
+80,T80d_vs_CK80d,"2,4-Di-Tert-Butylphenol",CK80d,T80d,40247,9721,0.0285,1.35,Down
+80,T80d_vs_CK80d,S-ribosyl-L-homocysteine,CK80d,T80d,320233,729767,0.0286,1.72,Up
+80,T80d_vs_CK80d,Sodium ferulate,CK80d,T80d,1235967,55389,0.0292,1.75,Down
+80,T80d_vs_CK80d,PolygalaxanthonⅧ,CK80d,T80d,24530,38230,0.0294,1.35,Up
+80,T80d_vs_CK80d,Hordatine B,CK80d,T80d,38173,9762,0.0295,1.41,Down
+80,T80d_vs_CK80d,L-Cysteinesulfinic acid,CK80d,T80d,17493,29193,0.03,1.17,Up
+80,T80d_vs_CK80d,Glucosamine,CK80d,T80d,91610,200600,0.03,1.44,Up
+80,T80d_vs_CK80d,Calystegine A3,CK80d,T80d,521733,239170,0.0301,1.52,Down
+80,T80d_vs_CK80d,Fructose,CK80d,T80d,4182000,13993333,0.0304,1.6,Up
+80,T80d_vs_CK80d,4-Hydroxy-3-methoxyphenylglycol sulfate potassium salt,CK80d,T80d,1137700,146733,0.0306,1.52,Down
+80,T80d_vs_CK80d,s7p,CK80d,T80d,226433,71817,0.0306,1.56,Down
+80,T80d_vs_CK80d,Tetraethylammonium fluoride,CK80d,T80d,158600,453733,0.0312,1.2,Up
+80,T80d_vs_CK80d,Homocysteine,CK80d,T80d,190500,352633,0.0312,1.46,Up
+80,T80d_vs_CK80d,8-Gingerol,CK80d,T80d,45170,19988,0.0318,1.19,Down
+80,T80d_vs_CK80d,N-Acetyl-L-glutamic acid,CK80d,T80d,284100,59463,0.032,1.88,Down
+80,T80d_vs_CK80d,D-Erythronolactone,CK80d,T80d,39130,22250,0.0321,1.14,Down
+80,T80d_vs_CK80d,L-Sorbose,CK80d,T80d,4332333,14133333,0.0321,1.61,Up
+80,T80d_vs_CK80d,Echinacoside,CK80d,T80d,55243,118647,0.0325,1.08,Up
+80,T80d_vs_CK80d,"N',N'',N'''-Tri-p-cinnamoylagmatine",CK80d,T80d,640833,47803,0.0328,1.56,Down
+80,T80d_vs_CK80d,8-O-acetyl shanzhiside methyl ester,CK80d,T80d,127580,13631,0.0329,1.37,Down
+80,T80d_vs_CK80d,(2S)-2-Isopropylmalate,CK80d,T80d,13123,4645,0.0336,1.19,Down
+80,T80d_vs_CK80d,Cyanidin O-rutinoside,CK80d,T80d,537133,1896333,0.0336,1.49,Up
+80,T80d_vs_CK80d,3-Hydroxykynurenine,CK80d,T80d,127417,20352,0.0342,1.94,Down
+80,T80d_vs_CK80d,N-(3-Indolylacetyl)-L-Alanine,CK80d,T80d,38830,16653,0.0343,1.34,Down
+80,T80d_vs_CK80d,Azetidine-2-carboxylic acid,CK80d,T80d,7781,15083,0.0345,1.3,Up
+80,T80d_vs_CK80d,L-Pyroglutamic acid,CK80d,T80d,1278167,186667,0.0347,1.7,Down
+80,T80d_vs_CK80d,Isoorientin,CK80d,T80d,5744,31903,0.035,1.77,Up
+80,T80d_vs_CK80d,Uracil,CK80d,T80d,181500,69957,0.0358,1.23,Down
+80,T80d_vs_CK80d,Dl-3-Hydroxynorvaline,CK80d,T80d,25860000,41876667,0.0363,1.28,Up
+80,T80d_vs_CK80d,"gamma,gamma-Dimethylallyl pyrophosphate",CK80d,T80d,256133,805267,0.0365,1.35,Up
+80,T80d_vs_CK80d,D-Pyroglutamic acid,CK80d,T80d,72733333,10217000,0.0367,1.64,Down
+80,T80d_vs_CK80d,D-Glucose 1-phosphate,CK80d,T80d,1595333,962367,0.0367,1.64,Down
+80,T80d_vs_CK80d,N-Acetyl-Dl-glutamic acid,CK80d,T80d,3130000,381367,0.0372,1.42,Down
+80,T80d_vs_CK80d,Aspartic Acid,CK80d,T80d,28126667,43606667,0.0375,1.18,Up
+80,T80d_vs_CK80d,1-O-Galloyl-D-glucose,CK80d,T80d,127297,34277,0.0381,1.73,Down
+80,T80d_vs_CK80d,3-Hydroxypropanoic acid,CK80d,T80d,83983,236400,0.0382,1.53,Up
+80,T80d_vs_CK80d,5-Phosphoribosyl 1-pyrophosphate,CK80d,T80d,61713,12697,0.0383,1.87,Down
+80,T80d_vs_CK80d,N-Acetylalanine,CK80d,T80d,44873,17620,0.0387,1.2,Down
+80,T80d_vs_CK80d,D-Glucose,CK80d,T80d,2556000,6763667,0.0392,1.75,Up
+80,T80d_vs_CK80d,"2,6-Di-tert-butylphenol",CK80d,T80d,43437,9205,0.0398,1.88,Down
+80,T80d_vs_CK80d,Oxidized glutathione,CK80d,T80d,211133,40117,0.04,1.36,Down
+80,T80d_vs_CK80d,5-oxoproline,CK80d,T80d,1373000,197933,0.0405,1.69,Down
+80,T80d_vs_CK80d,L-Alanyl-L-Phenylalanine,CK80d,T80d,223233,18104,0.0405,1.73,Down
+80,T80d_vs_CK80d,Delphinidin 3-O-Rutinoside,CK80d,T80d,29167,95807,0.0407,1.37,Up
+80,T80d_vs_CK80d,"7,8-Dihydroxy-4-methylcoumarin",CK80d,T80d,35687,9917,0.0408,2.11,Down
+80,T80d_vs_CK80d,Melezitose,CK80d,T80d,26226667,60126667,0.0411,1.74,Up
+80,T80d_vs_CK80d,Methyl 4-hydroxycinnamate,CK80d,T80d,9171,5140,0.0411,1.11,Down
+80,T80d_vs_CK80d,L-Leucyl-L-alanine,CK80d,T80d,128910,21164,0.0419,1.67,Down
+80,T80d_vs_CK80d,"9,10,13-Trihydroxyoctadec-11-enoic acid",CK80d,T80d,77140,17040,0.042,1.27,Down
+80,T80d_vs_CK80d,Irisolidone 7-O-beta-d-glucoside,CK80d,T80d,25840,49550,0.0425,1.25,Up
+80,T80d_vs_CK80d,L-Threonine,CK80d,T80d,502333,1164000,0.0426,1.42,Up
+80,T80d_vs_CK80d,Isoacteoside,CK80d,T80d,75597,35420,0.043,1.41,Down
+80,T80d_vs_CK80d,Sibiricose A5,CK80d,T80d,57633,18630,0.0436,1.16,Down
+80,T80d_vs_CK80d,4-Acetamidobutyric Acid,CK80d,T80d,375067,500000,0.0442,1.16,Up
+80,T80d_vs_CK80d,Pantetheine,CK80d,T80d,141433,46000,0.0444,1.5,Down
+80,T80d_vs_CK80d,Di-O-methylquercetin,CK80d,T80d,69030,15547,0.0444,1.27,Down
+80,T80d_vs_CK80d,Quinic acid O-di-glucuronic acid,CK80d,T80d,23723,55967,0.0445,1.22,Up
+80,T80d_vs_CK80d,Hydroxycinnamate,CK80d,T80d,442900,132290,0.0447,1.32,Down
+80,T80d_vs_CK80d,Coniferylaldehyde,CK80d,T80d,47827,17516,0.0449,1.24,Down
+80,T80d_vs_CK80d,Luteolin O-hexosyl-O-hexosyl-O-hexoside,CK80d,T80d,55757,144087,0.0449,1.1,Up
+80,T80d_vs_CK80d,Ala-trp,CK80d,T80d,228333,58717,0.0467,1.2,Down
+80,T80d_vs_CK80d,2'-Deoxycytidine,CK80d,T80d,221567,152367,0.0478,1.13,Down
+80,T80d_vs_CK80d,Chicoric acid,CK80d,T80d,83223,14113,0.0479,1.73,Down
+80,T80d_vs_CK80d,"D-Fructose-1,6-biphosphate",CK80d,T80d,260200,114000,0.0486,1.63,Down
+80,T80d_vs_CK80d,Orotic acid,CK80d,T80d,4418667,11649000,0.0488,1.43,Up
+80,T80d_vs_CK80d,Forsythoside A,CK80d,T80d,47813,21293,0.0494,1.49,Down
+80,T80d_vs_CK80d,D-Tagatose,CK80d,T80d,3157333,4371000,0.05,1.11,Up

@@ -1,0 +1,17 @@
+{
+  "name": "crystal-pomelo-ai4s",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "AI4S reproduction workflow for Crystal honey pomelo metabolomics, peak areas, and fruit quality",
+  "scripts": {
+    "extract": "node skills/crystal-pomelo-metabolomics/scripts/extract_supplement.mjs",
+    "analyze": "node skills/crystal-pomelo-metabolomics/scripts/analyze.mjs",
+    "test": "node --test skills/crystal-pomelo-metabolomics/scripts/*.test.mjs",
+    "verify": "node skills/crystal-pomelo-metabolomics/scripts/verify_outputs.mjs",
+    "build": "node scripts/build_site_data.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

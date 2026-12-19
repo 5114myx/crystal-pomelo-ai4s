@@ -1,0 +1,115 @@
+{
+  "status": "pass",
+  "generatedAt": "2026-12-19T12:35:35.732Z",
+  "inputPath": "data/differential_metabolites.csv",
+  "inputSha256": "e142e578198fd7acf8e0a078d4a7b99db812b9bc91242fdf617d6e79f6b9df35",
+  "expectedCounts": {
+    "0": 17,
+    "50": 42,
+    "80": 176,
+    "total": 235
+  },
+  "actualCounts": {
+    "0": 17,
+    "50": 42,
+    "80": 176
+  },
+  "checks": [
+    {
+      "name": "column:time_day",
+      "pass": true,
+      "details": "present"
+    },
+    {
+      "name": "column:contrast",
+      "pass": true,
+      "details": "present"
+    },
+    {
+      "name": "column:metabolite",
+      "pass": true,
+      "details": "present"
+    },
+    {
+      "name": "column:control_group",
+      "pass": true,
+      "details": "present"
+    },
+    {
+      "name": "column:treatment_group",
+      "pass": true,
+      "details": "present"
+    },
+    {
+      "name": "column:control_mean_peak_area",
+      "pass": true,
+      "details": "present"
+    },
+    {
+      "name": "column:treatment_mean_peak_area",
+      "pass": true,
+      "details": "present"
+    },
+    {
+      "name": "column:p_value",
+      "pass": true,
+      "details": "present"
+    },
+    {
+      "name": "column:vip",
+      "pass": true,
+      "details": "present"
+    },
+    {
+      "name": "column:direction_reported",
+      "pass": true,
+      "details": "present"
+    },
+    {
+      "name": "unique_time_metabolite_keys",
+      "pass": true,
+      "details": "0 duplicates"
+    },
+    {
+      "name": "valid_values_and_directions",
+      "pass": true,
+      "details": "all numeric and direction checks passed"
+    },
+    {
+      "name": "expected_rows_day_0",
+      "pass": true,
+      "details": "expected 17, found 17"
+    },
+    {
+      "name": "expected_rows_day_50",
+      "pass": true,
+      "details": "expected 42, found 42"
+    },
+    {
+      "name": "expected_rows_day_80",
+      "pass": true,
+      "details": "expected 176, found 176"
+    },
+    {
+      "name": "expected_total_rows",
+      "pass": true,
+      "details": "expected 235, found 235"
+    },
+    {
+      "name": "no_zero_peak_area_pseudocount_used",
+      "pass": true,
+      "details": "all peak-area means are positive; direct ratio used"
+    }
+  ],
+  "errors": [],
+  "warnings": [],
+  "outputHashes": {
+    "analysis/results/cleaned_metabolites.csv": "5884757c33279c2d9df150f064acad5a3a6121d0fae874841fecdc1b944488c4",
+    "analysis/results/time_summary.csv": "b78eb3c60b1b35e7c082f5fefb3689d8853de9b5c42178c0fb20d948e86f3ae8",
+    "analysis/results/module_summary.csv": "3db011950af535830a5b8016649d81287f03bc1f7488646e6a48b11dde96b416",
+    "analysis/results/marker_summary.csv": "51316e52de674ffe37e0e9f5dbd5505c67ead61aa4f86e2af46b766b4ea9c79e",
+    "analysis/results/summary.json": "3f50d5d0f116f1b31314deb96829351a98a1c32505ddf6f7d4fb9f0b19b2dcae",
+    "site/data/metabolites.json": "b9a2770e626e4c61da7b3af411658ccbb11756a5bdf15c064f572a053b9866c8",
+    "site/data/summary.json": "3f50d5d0f116f1b31314deb96829351a98a1c32505ddf6f7d4fb9f0b19b2dcae"
+  }
+}

@@ -1,0 +1,4 @@
+time_day,contrast,control_group,treatment_group,n,up,down,mean_log2fc,median_log2fc,q1_log2fc,q3_log2fc,median_fold_change,min_log2fc,max_log2fc,max_abs_log2fc
+0,T0d_vs_CK0d,CK0d,T0d,17,15,2,1.288353,1.324414,1.10815,1.593551,2.504312,-1.623292,3.642844,3.642844
+50,T50d_vs_CK50d,CK50d,T50d,42,36,6,0.909603,1.124172,0.588517,1.639316,2.179764,-1.936475,2.273628,2.273628
+80,T80d_vs_CK80d,CK80d,T80d,176,70,106,-0.862572,-1.183409,-2.42391,1.137889,0.44031,-5.122116,2.473564,5.122116

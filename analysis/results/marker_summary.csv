@@ -1,0 +1,13 @@
+time_day,metabolite,role,module,module_label,control_mean_peak_area,treatment_mean_peak_area,fold_change,log2fc,p_value,vip,direction
+0,Lonicerin,摘要点名的上调黄酮,flavonoid,类黄酮相关,217667,656900,3.017913,1.593551,0.0228,1.36,Up
+0,D-Glucose 1-phosphate,糖磷酸中间体,sugar_carbohydrate,糖与碳水化合物,877100,1339000,1.526622,0.610343,0.0433,1.35,Up
+80,L-Phenylalanine,苯丙烷途径起始氨基酸,phenylpropanoid_lignin,苯丙烷/木质素相关,19050000,54163333,2.84322,1.507526,0.0003,1.43,Up
+80,3-O-p-Coumaroylquinic acid,酚酸/木质素相关分支,phenylpropanoid_lignin,苯丙烷/木质素相关,132793,6777,0.051034,-4.292389,0.0011,1.6,Down
+80,Cinnamic Acid,肉桂酸中间体,phenylpropanoid_lignin,苯丙烷/木质素相关,1058967,2882667,2.72215,1.444747,0.0057,1.44,Up
+80,Kaempferol 3-O-robinobioside,摘要点名的上调黄酮醇,flavonoid,类黄酮相关,39123,189100,4.833474,2.27306,0.0069,1.9,Up
+80,Lonicerin,摘要点名的上调黄酮,flavonoid,类黄酮相关,81213,397233,4.891249,2.290203,0.0092,1.83,Up
+80,Sinapic acid-O-glucoside,芥子酸酚类分支,phenylpropanoid_lignin,苯丙烷/木质素相关,3097333,256067,0.082673,-3.596433,0.011,1.52,Down
+80,Ferulic Acid,木质素单体前体相关,phenylpropanoid_lignin,苯丙烷/木质素相关,824467,37306,0.045249,-4.465982,0.0195,1.73,Down
+80,Fructose,可溶性糖/品质相关,sugar_carbohydrate,糖与碳水化合物,4182000,13993333,3.346086,1.742475,0.0304,1.6,Up
+80,D-Glucose 1-phosphate,糖磷酸中间体,sugar_carbohydrate,糖与碳水化合物,1595333,962367,0.603239,-0.729199,0.0367,1.64,Down
+80,D-Glucose,可溶性糖/品质相关,sugar_carbohydrate,糖与碳水化合物,2556000,6763667,2.646192,1.403918,0.0392,1.75,Up

@@ -1,0 +1,15 @@
+{
+  "extractedAt": "2026-12-19T12:09:34.041Z",
+  "sourceFile": "mmc1.docx",
+  "sourceUrl": "https://ars.els-cdn.com/content/image/1-s2.0-S0925521425004430-mmc1.docx",
+  "sourceSha256": "06c6a598836db4092048c3d55814819f31cb4629a7acca1a46afee8c4985d443",
+  "outputFile": "differential_metabolites.csv",
+  "outputSha256": "e142e578198fd7acf8e0a078d4a7b99db812b9bc91242fdf617d6e79f6b9df35",
+  "tableCounts": {
+    "0": 17,
+    "50": 42,
+    "80": 176
+  },
+  "totalRows": 235,
+  "note": "Values are group-level mean LC-MS peak areas extracted from Supplementary Material S1."
+}

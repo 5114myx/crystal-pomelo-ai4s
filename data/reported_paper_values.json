@@ -1,0 +1,72 @@
+{
+  "citation": {
+    "title": "Metabolome and transcriptome analyses reveal that pollination with 'Guanxi' honey pomelo pollen alleviates the postharvest fruit granulation of 'crystal' honey pomelo",
+    "authors": [
+      "Jing Yang",
+      "Minxian Duan",
+      "Birong Zhang",
+      "Wenbin Shi",
+      "Suyun Yan",
+      "Xuejia Li",
+      "Chunrui Long",
+      "Hongming Liu",
+      "Lina Guo",
+      "Hanyao Zhang",
+      "Xianyan Zhou"
+    ],
+    "journal": "Postharvest Biology and Technology",
+    "year": 2025,
+    "volume": 230,
+    "article": "113831",
+    "doi": "10.1016/j.postharvbio.2025.113831",
+    "doiUrl": "https://doi.org/10.1016/j.postharvbio.2025.113831",
+    "publisherUrl": "https://www.sciencedirect.com/science/article/abs/pii/S0925521425004430"
+  },
+  "retrievalDate": "2026-12-19",
+  "study": {
+    "species": "Crystal honey pomelo (Citrus maxima)",
+    "treatment": "Cross-pollination with 'Guanxi' honey pomelo pollen",
+    "control": "Self-pollination",
+    "storageDays": [0, 50, 80],
+    "tissues": ["Juice sacs"],
+    "assays": ["LC-MS metabolomics", "RNA-seq transcriptomics", "Morphological observation", "Lignin assessment"]
+  },
+  "abstractReported": {
+    "obviousGranulationControlByDay": 80,
+    "granulationDelayedInTreatment": true,
+    "differentialMetaboliteClasses": 42,
+    "differentialIndividualMetabolites": 235,
+    "mostPrimaryUpregulatedInTreatment": true,
+    "majoritySecondaryDownregulatedInTreatment": true,
+    "highlightedUpFlavonoids": ["Kaempferol 3-O-robinobioside", "Lonicerin"],
+    "ligninRelatedDEGs": 54,
+    "downregulatedLigninRelatedDEGs": 49,
+    "downregulatedLigninRelatedDEGPercent": 90.7,
+    "highlightedDownGeneFamilies": ["PAL", "C4H", "CCR", "F5H", "POD"],
+    "coreConclusion": "Cross-pollination inhibits lignin accumulation in juice sacs and thereby alleviates postharvest granulation."
+  },
+  "publishedFigure4FeatureCounts": [
+    {"time_day": 0, "contrast": "T0d vs CK0d", "up": 497, "down": 823, "not_significant": 18347, "total": 19667},
+    {"time_day": 50, "contrast": "T50d vs CK50d", "up": 1200, "down": 1389, "not_significant": 17283, "total": 19872},
+    {"time_day": 80, "contrast": "T80d vs CK80d", "up": 2251, "down": 2965, "not_significant": 14576, "total": 19792}
+  ],
+  "publishedFigure3Intercepts": [
+    {"contrast": "T0d vs CK0d", "r2Intercept": 0.94, "q2Intercept": -1.78, "observedR2": 1.0},
+    {"contrast": "T50d vs CK50d", "r2Intercept": 0.98, "q2Intercept": -1.21, "observedR2": 1.0},
+    {"contrast": "T80d vs CK80d", "r2Intercept": 0.94, "q2Intercept": -1.72, "observedR2": 1.0}
+  ],
+  "supplementTableCounts": {
+    "0": 17,
+    "50": 42,
+    "80": 176,
+    "total": 235
+  },
+  "sources": [
+    {"label": "DOI / Crossref", "url": "https://api.crossref.org/works/10.1016/j.postharvbio.2025.113831"},
+    {"label": "Publisher abstract", "url": "https://www.sciencedirect.com/science/article/abs/pii/S0925521425004430"},
+    {"label": "Yunnan Academy institutional repository", "url": "https://yunnan.agriir.cn/resources/detail/2/9ef28a32-3a88-4a44-9415-5f8f285a9b8a.html"},
+    {"label": "Supplementary Material S1", "url": "https://ars.els-cdn.com/content/image/1-s2.0-S0925521425004430-mmc1.docx"},
+    {"label": "Figure 2 source image", "url": "https://ars.els-cdn.com/content/image/1-s2.0-S0925521425004430-gr2_lrg.jpg"}
+  ]
+}
+

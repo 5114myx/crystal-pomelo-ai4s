@@ -1,0 +1,138 @@
+{
+  "skill": "crystal-pomelo-metabolomics",
+  "skillFile": "skills/crystal-pomelo-metabolomics/SKILL.md",
+  "invokedBy": "Codex AI4S workflow",
+  "command": "node skills/crystal-pomelo-metabolomics/scripts/analyze.mjs",
+  "startedAt": "2026-12-19T12:35:35.700Z",
+  "completedAt": "2026-12-19T12:35:35.732Z",
+  "durationMs": 32,
+  "runtime": {
+    "node": "v24.24.0",
+    "platform": "win32"
+  },
+  "input": {
+    "path": "data/differential_metabolites.csv",
+    "sha256": "e142e578198fd7acf8e0a078d4a7b99db812b9bc91242fdf617d6e79f6b9df35"
+  },
+  "outputs": [
+    "analysis/results/cleaned_metabolites.csv",
+    "analysis/results/time_summary.csv",
+    "analysis/results/module_summary.csv",
+    "analysis/results/marker_summary.csv",
+    "analysis/results/summary.json",
+    "site/data/metabolites.json",
+    "site/data/summary.json"
+  ],
+  "qaStatus": "pass",
+  "keyResults": {
+    "metabolites": 235,
+    "up": 121,
+    "down": 114,
+    "timeSummary": [
+      {
+        "time_day": 0,
+        "contrast": "T0d_vs_CK0d",
+        "control_group": "CK0d",
+        "treatment_group": "T0d",
+        "n": 17,
+        "up": 15,
+        "down": 2,
+        "mean_log2fc": 1.288353,
+        "median_log2fc": 1.324414,
+        "q1_log2fc": 1.10815,
+        "q3_log2fc": 1.593551,
+        "median_fold_change": 2.504312,
+        "min_log2fc": -1.623292,
+        "max_log2fc": 3.642844,
+        "max_abs_log2fc": 3.642844
+      },
+      {
+        "time_day": 50,
+        "contrast": "T50d_vs_CK50d",
+        "control_group": "CK50d",
+        "treatment_group": "T50d",
+        "n": 42,
+        "up": 36,
+        "down": 6,
+        "mean_log2fc": 0.909603,
+        "median_log2fc": 1.124172,
+        "q1_log2fc": 0.588517,
+        "q3_log2fc": 1.639316,
+        "median_fold_change": 2.179764,
+        "min_log2fc": -1.936475,
+        "max_log2fc": 2.273628,
+        "max_abs_log2fc": 2.273628
+      },
+      {
+        "time_day": 80,
+        "contrast": "T80d_vs_CK80d",
+        "control_group": "CK80d",
+        "treatment_group": "T80d",
+        "n": 176,
+        "up": 70,
+        "down": 106,
+        "mean_log2fc": -0.862572,
+        "median_log2fc": -1.183409,
+        "q1_log2fc": -2.42391,
+        "q3_log2fc": 1.137889,
+        "median_fold_change": 0.44031,
+        "min_log2fc": -5.122116,
+        "max_log2fc": 2.473564,
+        "max_abs_log2fc": 5.122116
+      }
+    ],
+    "kruskalWallis": {
+      "h": 38.006341,
+      "raw_h": 38.006341,
+      "tie_correction": 1,
+      "df": 2,
+      "p_value": 5.585e-9,
+      "epsilon_squared": 0.1552,
+      "interpretation": "Storage-time distributions of differential-metabolite log2FC differ if p < 0.05."
+    },
+    "pairwiseMannWhitney": [
+      {
+        "first_time_day": 0,
+        "second_time_day": 50,
+        "contrast": "day_0_vs_day_50",
+        "n_first": 17,
+        "n_second": 42,
+        "u": 294,
+        "z": 1.046,
+        "p_value": 0.29554523,
+        "rank_biserial": 0.1765,
+        "common_language_effect": 0.5882,
+        "interpretation": "positive rank-biserial means day 0 log2FC tends to exceed day 50",
+        "p_adjusted_holm": 0.29554523
+      },
+      {
+        "first_time_day": 0,
+        "second_time_day": 80,
+        "contrast": "day_0_vs_day_80",
+        "n_first": 17,
+        "n_second": 176,
+        "u": 605,
+        "z": 4.049,
+        "p_value": 0.00005145,
+        "rank_biserial": 0.5956,
+        "common_language_effect": 0.7978,
+        "interpretation": "positive rank-biserial means day 0 log2FC tends to exceed day 80",
+        "p_adjusted_holm": 0.0001029
+      },
+      {
+        "first_time_day": 50,
+        "second_time_day": 80,
+        "contrast": "day_50_vs_day_80",
+        "n_first": 42,
+        "n_second": 176,
+        "u": 1817,
+        "z": 5.1144,
+        "p_value": 3.1e-7,
+        "rank_biserial": 0.5084,
+        "common_language_effect": 0.7542,
+        "interpretation": "positive rank-biserial means day 50 log2FC tends to exceed day 80",
+        "p_adjusted_holm": 9.3e-7
+      }
+    ]
+  }
+}
