@@ -2,6 +2,9 @@
 
 面向真实科研任务的可追溯复现项目：以 Yang 等（2025）水晶蜜柚异花授粉缓解采后汁胞粒化的论文为对象，从公开补充材料提取 235 个差异代谢物的组均 LC-MS 峰面积，完成定量、统计检验、模块解释、6 张核心图复现，并发布为可交互的静态网站。
 
+- **GitHub 仓库**：https://github.com/5114myx/crystal-pomelo-ai4s
+- **GitHub Pages 在线站点**：https://5114myx.github.io/crystal-pomelo-ai4s/
+
 **论文**：Yang, J., Duan, M., Zhang, B., Shi, W., Yan, S., Li, X., Long, C., Liu, H., Guo, L., Zhang, H., & Zhou, X. (2025). *Metabolome and transcriptome analyses reveal that pollination with 'Guanxi' honey pomelo pollen alleviates the postharvest fruit granulation of 'crystal' honey pomelo*. Postharvest Biology and Technology, 230, 113831. [DOI](https://doi.org/10.1016/j.postharvbio.2025.113831)
 
 ## 项目成果
